@@ -16,6 +16,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .brand svg{width:30px;height:30px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;border-radius:999px;padding:0 22px;min-height:48px;transition:transform .15s,box-shadow .15s;box-shadow:0 6px 20px var(--glow)}
 .btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 .btn.off{opacity:.45;pointer-events:none;box-shadow:none}
 .btn.small{min-height:40px;padding:0 16px;font-size:15px;box-shadow:none}
 .btn svg{width:20px;height:20px}
@@ -46,6 +47,7 @@ h2{font-size:clamp(30px,4.4vw,44px);letter-spacing:-.03em;line-height:1.08;margi
 .step .n{position:absolute;top:28px;left:28px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:15px}
 .step h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
 .step p{margin:0;color:var(--ink2);font-size:15.5px}
+.soon{display:inline-block;margin-top:6px;font-size:13px;font-weight:750;border:1.5px dashed var(--ink2);border-radius:999px;padding:1px 9px;color:var(--ink)}
 .chip{display:inline-block;font:700 14px ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:1px 7px;color:var(--ink)}
 .copy{cursor:pointer}a.chip{text-decoration:underline;text-underline-offset:3px}
 .promise{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
@@ -56,6 +58,11 @@ h2{font-size:clamp(30px,4.4vw,44px);letter-spacing:-.03em;line-height:1.08;margi
 .tabs button{font:inherit;font-weight:750;font-size:16px;border:0;background:none;color:var(--ink2);border-radius:999px;padding:0 20px;min-height:42px;cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
 [role=tabpanel]{animation:fade .35s}@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+.get{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:44px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.get h2{margin-bottom:12px}.get p{color:var(--ink2);margin:0 0 14px;font-size:17.5px;max-width:30em}.get .eyebrow{margin-bottom:8px}
+.get .btn{margin-top:8px}.get .fine{font-size:14px;margin:12px 0 0}
+.get-art svg{width:100%;height:auto}
+@media(max-width:760px){.get{grid-template-columns:1fr;padding:30px 24px;border-radius:26px}.get-art{order:-1;max-width:320px}}
 .dark{background:var(--ink);color:var(--bg);border-radius:32px;padding:56px 40px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
 .dark h2{color:var(--bg)}.dark p{color:color-mix(in srgb,var(--bg) 75%,transparent);margin:0;font-size:18px;max-width:32em}
 .dark .btn{background:var(--bg);color:var(--ink)}
@@ -88,7 +95,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <h1>Smooth roads.<br>He'll still complain.</h1>
 <p class="lead">Pebble is the grumpy rock who lives on your Tripper dash. Set him up in two minutes, then keep him fresh with updates, right from your phone.</p>
 <div class="cta">
-<a class="btn" id="get" href="pebble-update.bin" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download update</a>
+
+<a class="btn" href="#get-pebble">Get a Pebble</a>
+<a class="btn ghost" id="get" href="pebble-update.bin" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download update</a>
 <span class="meta">Version <b id="version">…</b><span id="when"></span><br>Have Pebble already? <a href="#how" data-tab="update">How to update</a></span>
 </div>
 </div>
@@ -128,7 +137,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <article class="step"><span class="n">3</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="14" width="80" height="18" rx="6" fill="var(--card)"/><rect x="20" y="38" width="80" height="18" rx="6" fill="var(--card)"><animate attributeName="stroke-width" values="4;7;4" dur="2s" repeatCount="indefinite"/></rect><rect x="20" y="62" width="80" height="18" rx="6" fill="var(--card)"/><path d="M30 23h30M30 47h40M30 71h24" stroke-width="3"/><path d="M80 47l4 4 7-8"/></svg></div>
 <h3>Pick your bike</h3><p>A page opens by itself, or open <a class="chip" href="http://192.168.4.1">192.168.4.1</a>. Tap your bike and type the Wi-Fi password your dash shows.</p></article>
 <article class="step"><span class="n">4</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-linecap="round"><circle cx="60" cy="45" r="36" fill="var(--card)" stroke-width="4"/><circle cx="48" cy="44" r="7" fill="var(--ink)" stroke="none"/><circle cx="72" cy="44" r="7" fill="var(--ink)" stroke="none"/><path d="M40 33l14 4M80 33l-14 4" stroke-width="4"/><path d="M52 60q8-5 16 0" stroke-width="4"><animate attributeName="d" values="M52 60q8-5 16 0;M52 58q8 6 16 0;M52 60q8-5 16 0" dur="3s" repeatCount="indefinite"/></path></svg></div>
-<h3>Say hi</h3><p>He's on your dash in about a minute. iPhone? Settings › Bluetooth › <b>Pebble</b>, and he knows the time and who's calling.</p></article>
+<h3>Say hi</h3><p>He's on your dash in about a minute. iPhone? Settings › Bluetooth › <b>Pebble</b>, and he knows the time and who's calling. <span class="soon">Android app coming soon</span></p></article>
 </div></div>
 <div role="tabpanel" id="p-update" aria-labelledby="t-update" hidden>
 <p class="sub">No computer, no app. Just your phone and Pebble plugged into the bike.</p>
@@ -151,6 +160,27 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 </div></section>
 
 
+<section id="get-pebble"><div class="wrap"><div class="get reveal">
+<div class="get-text">
+<p class="eyebrow">Get a Pebble</p>
+<h2>Just plug him in.</h2>
+<p>A small board with Pebble already on it. Plug it into your Himalayan's USB-C, and he wakes up on your dash. No wires to cut, no soldering, nothing to install.</p>
+<p>You pay for the board and shipping. Pebble comes free on it.</p>
+<a class="btn" id="want" href="#get-pebble" target="_blank" rel="noopener">I want one</a>
+<p class="fine" id="wantNote">Just telling us you're interested. No payment now.</p>
+</div>
+<div class="get-art" aria-hidden="true"><svg viewBox="0 0 330 220" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<g><animateTransform attributeName="transform" type="translate" values="-26 0;0 0;0 0;-26 0" keyTimes="0;.3;.85;1" dur="4s" repeatCount="indefinite"/>
+<rect x="18" y="86" width="96" height="58" rx="10" fill="var(--card)"/><rect x="34" y="100" width="30" height="30" rx="4"/><circle cx="90" cy="104" r="4" fill="var(--ink)" stroke="none"/><circle cx="90" cy="126" r="4" fill="var(--ink)" stroke="none"/>
+<path d="M114 115h34"/><rect x="148" y="106" width="18" height="18" rx="4" fill="var(--ink)"/></g>
+<circle cx="252" cy="115" r="66" fill="#15181a" stroke="#2b3034" stroke-width="8"/>
+<circle cx="252" cy="115" r="54" fill="var(--stone)" stroke="none"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.3;.4;.9;1" dur="4s" repeatCount="indefinite"/></circle>
+<g stroke-width="5"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.33;.43;.9;1" dur="4s" repeatCount="indefinite"/>
+<circle cx="234" cy="112" r="11" fill="var(--eye)" stroke="none"/><circle cx="270" cy="112" r="11" fill="var(--eye)" stroke="none"/><circle cx="234" cy="114" r="5" fill="#16201d" stroke="none"/><circle cx="270" cy="114" r="5" fill="#16201d" stroke="none"/>
+<path d="M222 96l20 6M282 96l-20 6M242 140q10-6 20 0"/></g>
+<path d="M166 115h20" stroke="#2b3034" stroke-width="8"/></svg></div>
+</div></div></section>
+
 <section id="faq"><div class="wrap faq">
 <p class="eyebrow reveal">Questions</p><h2 class="reveal">Things people ask</h2>
 <details><summary>The page at 192.168.4.1 won't open</summary><p>The link <a href="http://192.168.4.1">192.168.4.1</a> only works while your phone is on the Pebble-Setup Wi-Fi. If it asks, choose to stay connected even without internet. Type <b>http://</b>, not https.</p></details>
@@ -159,10 +189,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <details><summary>He's not showing on my dash</summary><p>Check Screen Type is set to Digital, then turn the key off and on. He needs the dash's Wi-Fi switched on.</p></details>
 <details><summary>New bike, or I changed the dash password</summary><p>Hold BOOT for 7 seconds and do steps 2 and 3 again. He keeps the old bike until the new one works.</p></details>
 <details><summary>Do I lose anything?</summary><p>No. He keeps your bike, your paired phone and everything he remembers about your rides.</p></details>
+<details><summary>Does it work with Android?</summary><p>Yes, Pebble works on the dash with any phone. Calls, music and the clock need an iPhone for now. An Android app is coming soon.</p></details>
 <details><summary>Do I have to update?</summary><p>No. He keeps working as he is. Updates just make him better company. Slightly.</p></details>
 </div></section>
 
-<footer><div class="wrap"><span>Pebble. Grumpy since 2026.</span><span>Not made by or connected to Royal Enfield. <a href="https://github.com/karandocs/pebble-dash/tree/main/versions">Older versions</a></span></div></footer>
+<footer><div class="wrap"><span>Pebble. Grumpy since 2026.</span><span>Not made by or connected to Royal Enfield.</span></div></footer>
 
 <script>
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -190,6 +221,9 @@ let t=0;setInterval(()=>{t+=.04;$('drift').style.transform=`translateY(${Math.si
 // reveal on scroll
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach((el,k)=>{el.style.transitionDelay=(k%4)*70+'ms';io.observe(el)});
+// requests: the form opens in a new tab. Empty: not open yet
+const FORM='';
+if(FORM){$('want').href=FORM}else{$('want').removeAttribute('target');$('want').removeAttribute('href');$('want').classList.add('off');$('want').textContent='Requests open soon';$('wantNote').textContent='Check back in a few days.'}
 // tabs
 function tab(k){document.querySelectorAll('[role=tab]').forEach(t=>t.setAttribute('aria-selected',t.dataset.tab==k));
 $('p-setup').hidden=k!='setup';$('p-update').hidden=k!='update'}
