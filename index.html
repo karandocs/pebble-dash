@@ -222,7 +222,7 @@ let t=0;setInterval(()=>{t+=.04;$('drift').style.transform=`translateY(${Math.si
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach((el,k)=>{el.style.transitionDelay=(k%4)*70+'ms';io.observe(el)});
 // requests: the form opens in a new tab. Empty: not open yet
-const FORM='';
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLSd_J-Nn93pq3hPBLeGiuX1NiILxr9BnxHOkeqbZI2xwCKWLog/viewform';
 if(FORM){$('want').href=FORM}else{$('want').removeAttribute('target');$('want').removeAttribute('href');$('want').classList.add('off');$('want').textContent='Requests open soon';$('wantNote').textContent='Check back in a few days.'}
 // tabs
 function tab(k){document.querySelectorAll('[role=tab]').forEach(t=>t.setAttribute('aria-selected',t.dataset.tab==k));
