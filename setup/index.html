@@ -62,9 +62,9 @@ footer p{margin:0 0 4px}
 <p class="soft">Mixing them up is the usual reason setup doesn't work.</p>
 <div class="keys">
 <div><svg viewBox="0 0 84 64" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="76" height="48" rx="7"/><path d="M16 23h30M16 34h52" /><path d="M16 45h.1M26 45h.1M36 45h.1M46 45h.1" stroke-width="7"/></svg>
-<div><b>Pebble's password</b><span>On the card. It joins your phone to Pebble.</span></div></div>
+<div><b>Pebble's password</b><span>On your card. Every Pebble has a different one. It joins your phone to Pebble.</span></div></div>
 <div><svg viewBox="0 0 84 64" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="42" cy="32" r="28"/><path d="M42 37h.1" stroke-width="7"/><path d="M34 29a11 11 0 0 1 16 0M27 21a21 21 0 0 1 30 0"/><path d="M30 48h24"/></svg>
-<div><b>Your bike's password</b><span>On the dash. It joins Pebble to your bike.</span></div></div>
+<div><b>Your bike's password</b><span>Usually <span class="chip">12345678</span>. If not, it's on the dash. It joins Pebble to your bike.</span></div></div>
 </div>
 
 <h2>Setup</h2>
@@ -80,7 +80,7 @@ footer p{margin:0 0 4px}
 <p><b>Pebble-Setup isn't in the list?</b> Hold the <b>BOOT</b> button on his board for 5 seconds, with him plugged in. Then look again.</p></li>
 <li><h3>Pick your bike</h3>
 <p>Pebble's page opens by itself. If it doesn't, open <a class="chip" href="http://192.168.4.1">http://192.168.4.1</a> in Safari or Chrome.</p>
-<p>Tap your bike, type the password <b>from the dash</b>, and tap <b>Join this bike</b>. Tick <b>Show password</b> to check what you typed.</p></li>
+<p>Tap your bike. When the page asks for the Wi-Fi password, type your bike's: try <span class="chip">12345678</span> first. If he says it's wrong, use the one your dash shows.</p><p>Then tap <b>Join this bike</b>. Tick <b>Show password</b> to check what you typed.</p></li>
 <li><h3>Look at your dash</h3>
 <p>When the page says “I'm in.”, Pebble-Setup closes by itself. His face is on the dash in about a minute.</p>
 <p>From now on he comes back by himself each time you turn the key on.</p></li>
@@ -103,7 +103,7 @@ footer p{margin:0 0 4px}
 <details><summary>Pebble-Setup isn't in the Wi-Fi list</summary><p>Check that he is plugged in and the key is on. Wait half a minute, then hold BOOT for 5 seconds. Press it only after he has power, not while you plug him in.</p><p>If he already knows a bike, Pebble-Setup closes again after 5 minutes with no phone on it. Hold BOOT again to reopen it.</p></details>
 <details><summary>His page won't open</summary><p>It only opens while your phone is on Pebble-Setup. Type the whole address, <b>http://192.168.4.1</b>, with http and not https. If it still won't open, turn off mobile data for a moment.</p></details>
 <details><summary>My bike isn't in his list</summary><p>Check that the dash's Wi-Fi is on, then tap <b>Look again</b>. You can also tap <b>It's not in the list</b> and type the Wi-Fi name exactly as the dash shows it.</p></details>
-<details><summary>It says “Wrong password”</summary><p>Here he wants your bike's password, the one on the dash. Tick <b>Show password</b> and compare it with the dash.</p></details>
+<details><summary>It says “Wrong password”</summary><p>Here he wants your bike's password, not the one on the card. If <b>12345678</b> doesn't work, use the one your dash shows. Tick <b>Show password</b> and compare it with the dash.</p></details>
 <details><summary>He's not on my dash</summary><p>Check that Screen Type is Digital and the dash's Wi-Fi is on. Turn the key off and on, then wait a minute.</p><p>Still nothing? Hold BOOT for 5 seconds and do steps 2 and 3 again.</p></details>
 <details><summary>Pebble isn't in my Bluetooth list</summary><p>Leave his face on the dash for 3 minutes, with your iPhone close by and the Bluetooth screen open. After a short start he waits that long before he turns Bluetooth on.</p></details>
 
