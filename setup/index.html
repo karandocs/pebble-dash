@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Set up your Pebble</title>
+<meta name="description" content="Set up Pebble on your Himalayan 450: his Wi-Fi, your bike's Wi-Fi and your iPhone, step by step.">
+<meta property="og:title" content="Set up your Pebble"><meta property="og:description" content="Five steps from your phone, next to the bike.">
+<meta name="theme-color" content="#9aa39b" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#202325" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#e9ebe8;--stone:#9aa39b;--ink:#16201d;--ink2:#3c4642;--card:#fff;--line:#d5d9d4;--eye:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#121416;--stone:#202325;--ink:#e3e4e1;--ink2:#a9aeab;--card:#1b1e20;--line:#2c3133;--eye:#9ba29f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+main,footer{max-width:680px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+header{background:var(--stone);padding:28px 20px 36px;text-align:center}
+header svg{display:block;width:210px;height:auto;margin:0 auto 10px}
+h1{font-size:clamp(34px,8vw,48px);line-height:1.05;letter-spacing:-.03em;font-weight:850;margin:0 0 10px;text-wrap:balance}
+header p{margin:0 auto;font-size:18px;max-width:28em}
+h2{font-size:clamp(26px,6vw,32px);letter-spacing:-.025em;line-height:1.12;margin:56px 0 12px;font-weight:850;text-wrap:balance}
+h3{font-size:21px;letter-spacing:-.01em;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px}.soft{color:var(--ink2)}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 0}
+.keys>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.keys svg{display:block;height:64px;width:auto;margin-bottom:12px}
+.keys b{display:block;font-size:18px;line-height:1.25;margin-bottom:4px}.keys span{color:var(--ink2);font-size:16px}
+ol.steps{list-style:none;margin:18px 0 0;padding:0;counter-reset:s}
+.steps>li{counter-increment:s;position:relative;padding:0 0 34px 56px}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:-4px;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:18px}
+.steps>li::after{content:"";position:absolute;left:18px;top:42px;bottom:12px;width:2px;background:var(--line)}
+.steps>li:last-child::after{display:none}.steps>li:last-child{padding-bottom:0}
+ul,.plain{margin:0 0 12px;padding-left:20px}li>ul:last-child,li>p:last-child{margin-bottom:0}
+ul li,.plain li{margin-bottom:6px}
+.chip{font:700 15px ui-monospace,Menlo,monospace;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px 7px;white-space:nowrap}
+.note{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:16px 18px;margin:14px 0 0}
+.note p:last-child{margin:0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:750;font-size:18px;line-height:1.35;padding:16px 36px 16px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:21px;width:10px;height:10px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(-135deg);top:26px}
+details>*:not(summary){color:var(--ink2)}details>:last-child{margin-bottom:18px}
+footer{margin-top:56px;padding-top:22px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+footer p{margin:0 0 4px}
+.lid{transform:scaleY(0);transform-box:fill-box;transform-origin:top;animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(0)}96%,98%{transform:scaleY(1)}}
+@media(max-width:420px){.keys{grid-template-columns:1fr}.keys>div{display:grid;grid-template-columns:84px 1fr;column-gap:14px;align-items:center}.keys svg{width:84px;height:auto;margin:0}}
+@media(prefers-reduced-motion:reduce){.lid{animation:none}html{scroll-behavior:auto}}
+</style></head><body>
+
+<header>
+<svg viewBox="0 0 280 150" aria-hidden="true"><g fill="none" stroke="var(--ink)" stroke-linecap="round" stroke-width="13">
+<circle cx="88" cy="80" r="30" fill="var(--eye)" stroke="none"/><circle cx="192" cy="80" r="30" fill="var(--eye)" stroke="none"/>
+<circle cx="88" cy="84" r="14" fill="#16201d" stroke="none"/><circle cx="192" cy="84" r="14" fill="#16201d" stroke="none"/>
+<rect class="lid" x="56" y="48" width="64" height="64" fill="var(--stone)" stroke="none"/><rect class="lid" x="160" y="48" width="64" height="64" fill="var(--stone)" stroke="none"/>
+<path d="M52 38 112 58M228 38 168 58"/><path stroke-width="9" d="M112 138Q140 118 168 138"/></g></svg>
+<h1>Set up your Pebble</h1>
+<p>Do this once, next to your Himalayan 450. You need your phone and the card that came with him.</p>
+</header>
+
+<main>
+<h2>There are two passwords</h2>
+<p class="soft">Mixing them up is the usual reason setup doesn't work.</p>
+<div class="keys">
+<div><svg viewBox="0 0 84 64" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="76" height="48" rx="7"/><path d="M16 23h30M16 34h52" /><path d="M16 45h.1M26 45h.1M36 45h.1M46 45h.1" stroke-width="7"/></svg>
+<div><b>Pebble's password</b><span>On the card. It joins your phone to Pebble.</span></div></div>
+<div><svg viewBox="0 0 84 64" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="42" cy="32" r="28"/><path d="M42 37h.1" stroke-width="7"/><path d="M34 29a11 11 0 0 1 16 0M27 21a21 21 0 0 1 30 0"/><path d="M30 48h24"/></svg>
+<div><b>Your bike's password</b><span>On the dash. It joins Pebble to your bike.</span></div></div>
+</div>
+
+<h2>Setup</h2>
+<ol class="steps">
+<li><h3>Get the bike ready</h3>
+<ul><li>Turn the key on.</li>
+<li>On the dash, set <b>Appearance › Screen Type › Digital</b>.</li>
+<li>Turn on the dash's Wi-Fi. Note its name, which starts with <span class="chip">RE_</span>, and its password.</li>
+<li>Plug Pebble into the bike's USB-C.</li></ul></li>
+<li><h3>Join Pebble's Wi-Fi</h3>
+<p>Wait half a minute. In your phone's Wi-Fi settings, pick <span class="chip">Pebble-Setup</span> and type the password <b>from the card</b>.</p>
+<p>If your phone says there is no internet, stay connected. That's normal.</p>
+<p><b>Pebble-Setup isn't in the list?</b> Hold the <b>BOOT</b> button on his board for 5 seconds, with him plugged in. Then look again.</p></li>
+<li><h3>Pick your bike</h3>
+<p>Pebble's page opens by itself. If it doesn't, open <a class="chip" href="http://192.168.4.1">http://192.168.4.1</a> in Safari or Chrome.</p>
+<p>Tap your bike, type the password <b>from the dash</b>, and tap <b>Join this bike</b>. Tick <b>Show password</b> to check what you typed.</p></li>
+<li><h3>Look at your dash</h3>
+<p>When the page says “I'm in.”, Pebble-Setup closes by itself. His face is on the dash in about a minute.</p>
+<p>From now on he comes back by himself each time you turn the key on.</p></li>
+<li><h3>Pair your iPhone, if you have one</h3>
+<p>Wait until his face has been on the dash for half a minute. Then open <b>Settings › Bluetooth</b>, tap <b>Pebble</b>, tap <b>Pair</b>, and allow notifications if asked.</p>
+<div class="note"><p><b>Pair only your own iPhone.</b></p><p>Pebble keeps the first phone that pairs with him and turns away every other one. You can't switch later.</p></div></li>
+</ol>
+
+<h2>What your iPhone adds</h2>
+<p>Pebble works without a phone. With your iPhone paired, he also:</p>
+<ul><li>knows the time, so he turns dark in the evening</li>
+<li>says who is calling</li>
+<li>has opinions about your music</li>
+<li>shows your calendar and reminder alerts</li></ul>
+<p class="soft">Names and titles appear on the dash, where people near the bike can read them. He never shows your messages. To stop all of it, open Settings › Bluetooth, tap the <b>i</b> next to Pebble and turn off <b>Share System Notifications</b>.</p>
+<p class="soft">On Android, setup and Pebble himself work the same. The phone extras need an iPhone, so skip step 5.</p>
+
+<h2>If something's wrong</h2>
+<details><summary>My phone won't join Pebble-Setup</summary><p>Use the password from the card, not the one on the dash. If you typed it wrong before, forget Pebble-Setup in your phone's Wi-Fi settings and join again.</p></details>
+<details><summary>Pebble-Setup isn't in the Wi-Fi list</summary><p>Check that he is plugged in and the key is on. Wait half a minute, then hold BOOT for 5 seconds. Press it only after he has power, not while you plug him in.</p><p>If he already knows a bike, Pebble-Setup closes again after 5 minutes with no phone on it. Hold BOOT again to reopen it.</p></details>
+<details><summary>His page won't open</summary><p>It only opens while your phone is on Pebble-Setup. Type the whole address, <b>http://192.168.4.1</b>, with http and not https. If it still won't open, turn off mobile data for a moment.</p></details>
+<details><summary>My bike isn't in his list</summary><p>Check that the dash's Wi-Fi is on, then tap <b>Look again</b>. You can also tap <b>It's not in the list</b> and type the Wi-Fi name exactly as the dash shows it.</p></details>
+<details><summary>It says “Wrong password”</summary><p>Here he wants your bike's password, the one on the dash. Tick <b>Show password</b> and compare it with the dash.</p></details>
+<details><summary>He's not on my dash</summary><p>Check that Screen Type is Digital and the dash's Wi-Fi is on. Turn the key off and on, then wait a minute.</p><p>Still nothing? Hold BOOT for 5 seconds and do steps 2 and 3 again.</p></details>
+<details><summary>Pebble isn't in my Bluetooth list</summary><p>Leave his face on the dash for 3 minutes, with your iPhone close by and the Bluetooth screen open. After a short start he waits that long before he turns Bluetooth on.</p></details>
+
+<h2>Later on</h2>
+<details><summary>I have a new bike, or its password changed</summary><p>Hold BOOT for 5 seconds and do steps 1 to 4 again. He keeps the old bike until the new one works.</p></details>
+<details><summary>I got an update file for him</summary>
+<ol class="plain"><li>Save the file on your phone while you have internet. Don't rename or unzip it.</li>
+<li>With Pebble plugged into the bike, hold BOOT for 5 seconds and join Pebble-Setup.</li>
+<li>Open <b>http://192.168.4.1</b> in Safari or Chrome. The page that pops up by itself sometimes can't pick files.</li>
+<li>Tap <b>Update Pebble</b>, pick the file and tap <b>Load update</b>.</li>
+<li>Keep the page open until it says “Done.” He restarts by himself.</li></ol>
+<p>He keeps your bike and your phone. Only use a file sent to you for your Pebble. He refuses anything else.</p></details>
+</main>
+
+<footer><p>Pebble. Grumpy since 2026.</p><p>© 2026 karandocs. All rights reserved.</p><p>Not made by or connected to Royal Enfield.</p></footer>
+</body></html>
