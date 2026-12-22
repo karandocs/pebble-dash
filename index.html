@@ -97,8 +97,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <div class="cta">
 
 <a class="btn" href="#get-pebble">Get a Pebble Device</a>
+<a class="btn ghost" href="setup/">Set up your Pebble</a>
 <a class="btn ghost" id="get" href="pebble-update.bin" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download update</a>
-<span class="meta">Version <b id="version">…</b><span id="when"></span><br>Have Pebble already? <a href="#how" data-tab="update">How to update</a></span>
+<span class="meta"><span id="ver">Version <b id="version">…</b><span id="when"></span><br></span>Have Pebble already? <a href="#how" data-tab="update">How to update</a></span>
 </div>
 </div>
 <div class="dash" aria-hidden="true">
@@ -135,17 +136,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <article class="step"><span class="n">2</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"><g transform="translate(60 66)"><circle r="5" fill="var(--ink)"/><path d="M-16-14a22 22 0 0 1 32 0"><animate attributeName="opacity" values=".2;1;1;.2" dur="2s" repeatCount="indefinite"/></path><path d="M-28-26a39 39 0 0 1 56 0"><animate attributeName="opacity" values=".2;.2;1;.2" dur="2s" repeatCount="indefinite"/></path><path d="M-40-38a56 56 0 0 1 80 0"><animate attributeName="opacity" values=".2;.2;.2;1" dur="2s" repeatCount="indefinite"/></path></g></svg></div>
 <h3>Join his Wi-Fi</h3><p>Pick <button class="chip copy" data-copy="Pebble-Setup">Pebble-Setup</button>. Password will be shared on WhatsApp.</p></article>
 <article class="step"><span class="n">3</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="14" width="80" height="18" rx="6" fill="var(--card)"/><rect x="20" y="38" width="80" height="18" rx="6" fill="var(--card)"><animate attributeName="stroke-width" values="4;7;4" dur="2s" repeatCount="indefinite"/></rect><rect x="20" y="62" width="80" height="18" rx="6" fill="var(--card)"/><path d="M30 23h30M30 47h40M30 71h24" stroke-width="3"/><path d="M80 47l4 4 7-8"/></svg></div>
-<h3>Pick your bike</h3><p>A page opens by itself, or open <a class="chip" href="http://192.168.4.1">192.168.4.1</a>. Tap your bike and type the Wi-Fi password your dash shows.</p></article>
+<h3>Pick your bike</h3><p>A page opens by itself, or open <a class="chip" href="http://192.168.4.1">192.168.4.1</a>. Tap your bike and type its Wi-Fi password. Usually <span class="chip">12345678</span>. If not, use the one your dash shows.</p></article>
 <article class="step"><span class="n">4</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-linecap="round"><circle cx="60" cy="45" r="36" fill="var(--card)" stroke-width="4"/><circle cx="48" cy="44" r="7" fill="var(--ink)" stroke="none"/><circle cx="72" cy="44" r="7" fill="var(--ink)" stroke="none"/><path d="M40 33l14 4M80 33l-14 4" stroke-width="4"/><path d="M52 60q8-5 16 0" stroke-width="4"><animate attributeName="d" values="M52 60q8-5 16 0;M52 58q8 6 16 0;M52 60q8-5 16 0" dur="3s" repeatCount="indefinite"/></path></svg></div>
-<h3>Say hi</h3><p>He's on your dash in about a minute. iPhone? Settings › Bluetooth › <b>Pebble</b>, and he knows the time and who's calling. <span class="soon">Android app soon</span></p></article>
+<h3>Say hi</h3><p>He's on your dash in about a minute. iPhone? Settings › Bluetooth › <b>Pebble</b>, and he knows the time and who's calling. <b>Pair only your own iPhone:</b> he keeps the first one and can't switch later. <span class="soon">Android app soon</span></p></article>
 </div></div>
 <div role="tabpanel" id="p-update" aria-labelledby="t-update" hidden>
 <p class="sub">No computer, no app. Just your phone and Pebble plugged into the bike.</p>
 <div class="steps">
 <article class="step"><span class="n">1</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="40" y="6" width="40" height="78" rx="8" fill="var(--card)"/><path d="M60 26v26m-11-11 11 11 11-11M50 64h20"><animateTransform attributeName="transform" type="translate" values="0 -3;0 3;0 -3" dur="1.6s" repeatCount="indefinite"/></path></svg></div>
-<h3>Download the file</h3><p>Tap <b>Download update</b> while you have internet. On iPhone it lands in the Files app.</p></article>
+<h3>Get the file</h3><p>Save the update file for your Pebble while you have internet. On iPhone it lands in the Files app.</p></article>
 <article class="step"><span class="n">2</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="22" width="84" height="46" rx="6" fill="var(--card)"/><rect x="30" y="34" width="22" height="22" rx="3"/><circle cx="80" cy="45" r="7" fill="var(--ink)"/><circle cx="80" cy="45" r="15" stroke-dasharray="94.2" stroke-dashoffset="94.2" transform="rotate(-90 80 45)"><animate attributeName="stroke-dashoffset" values="94.2;0;0" keyTimes="0;.8;1" dur="3s" repeatCount="indefinite"/></circle></svg></div>
-<h3>Hold BOOT for 7 s</h3><p>With Pebble powered on the bike, press and hold the <b>BOOT</b> button on his board.</p></article>
+<h3>Hold BOOT for 5 s</h3><p>With Pebble powered on the bike, press and hold the <b>BOOT</b> button on his board.</p></article>
 <article class="step"><span class="n">3</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"><g transform="translate(60 66)"><circle r="5" fill="var(--ink)"/><path d="M-16-14a22 22 0 0 1 32 0"><animate attributeName="opacity" values=".2;1;1;.2" dur="2s" repeatCount="indefinite"/></path><path d="M-28-26a39 39 0 0 1 56 0"><animate attributeName="opacity" values=".2;.2;1;.2" dur="2s" repeatCount="indefinite"/></path><path d="M-40-38a56 56 0 0 1 80 0"><animate attributeName="opacity" values=".2;.2;.2;1" dur="2s" repeatCount="indefinite"/></path></g></svg></div>
 <h3>Join his Wi-Fi</h3><p>Pick <button class="chip copy" data-copy="Pebble-Setup">Pebble-Setup</button>. Password will be shared on WhatsApp.</p></article>
 <article class="step"><span class="n">4</span><div class="art"><svg viewBox="0 0 120 90" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="38" width="92" height="14" rx="7" fill="var(--card)"/><rect x="18" y="42" width="0" height="6" rx="3" fill="var(--ink)" stroke="none"><animate attributeName="width" values="0;84;84" keyTimes="0;.75;1" dur="3s" repeatCount="indefinite"/></rect><path d="M50 70l7 7 14-14" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.74;.78;1" dur="3s" repeatCount="indefinite"/></path></svg></div>
@@ -154,7 +155,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 </div>
 <div class="promise">
 <div class="reveal"><b>He remembers you</b><span>Your bike, your phone and his grudges all stay.</span></div>
-<div class="reveal"><b>Can't break him</b><span>If an update goes wrong, he goes back to the old one by himself.</span></div>
+<div class="reveal"><b>Hard to break</b><span>If an update crashes at the start, he goes back to the old one by himself.</span></div>
 <div class="reveal"><b>About two minutes</b><span>Most of it is him restarting. Dramatically.</span></div>
 </div>
 </div></section>
@@ -185,9 +186,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <p class="eyebrow reveal">Questions</p><h2 class="reveal">Things people ask</h2>
 <details><summary>The page at 192.168.4.1 won't open</summary><p>The link <a href="http://192.168.4.1">192.168.4.1</a> only works while your phone is on the Pebble-Setup Wi-Fi. If it asks, choose to stay connected even without internet. Type <b>http://</b>, not https.</p></details>
 <details><summary>I can't pick the file</summary><p>The page that pops up by itself sometimes can't open files. Close it and open http://192.168.4.1 in Safari or Chrome instead.</p></details>
-<details><summary>It says "That is not a Pebble update"</summary><p>The file was renamed, zipped or only half downloaded. Download it again from this page and pick it as it is.</p></details>
+<details><summary>It says "That is not a Pebble update"</summary><p>The file was renamed, zipped or only half downloaded. Get the original file again and pick it as it is.</p></details>
 <details><summary>He's not showing on my dash</summary><p>Check Screen Type is set to Digital, then turn the key off and on. He needs the dash's Wi-Fi switched on.</p></details>
-<details><summary>New bike, or I changed the dash password</summary><p>Hold BOOT for 7 seconds and do steps 2 and 3 again. He keeps the old bike until the new one works.</p></details>
+<details><summary>New bike, or I changed the dash password</summary><p>Hold BOOT for 5 seconds and do steps 2 and 3 again. He keeps the old bike until the new one works.</p></details>
 <details><summary>Do I lose anything?</summary><p>No. He keeps your bike, your paired phone and everything he remembers about your rides.</p></details>
 <details><summary>Does it work with Android?</summary><p>Yes, the board works with any phone. Calls, music and the clock need an iPhone for now. A free Pebble app for Android is coming soon, and it won't need a board.</p></details>
 <details><summary>Do I have to update?</summary><p>No. He keeps working as he is. Updates just make him better company. Slightly.</p></details>
@@ -198,8 +199,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 <script>
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 fetch('latest.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(r=>{$('version').textContent=r.version;
-$('when').textContent=' · '+new Date(r.date).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'})}).catch(()=>{$('version').textContent='coming soon';document.querySelectorAll('a[download]').forEach(a=>{a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.classList.add('off');
-a.lastChild.textContent=a.closest('nav')?' Soon':' Update coming soon'});$('p-update').querySelector('.sub').textContent='The first update is on its way. Pebble works fine without it.'});
+$('when').textContent=' · '+new Date(r.date).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'})}).catch(()=>{$('ver').remove();document.querySelectorAll('a[download]').forEach(a=>{a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.classList.add('off');
+a.lastChild.textContent=a.closest('nav')?' Soon':' No update yet'});$('p-update').querySelector('.sub').textContent='No update yet. When there is one for your Pebble, you\'ll get the file.'});
 // Pebble lives
 const moods={grumpy:['M92 140 172 166M308 140 228 166','M168 292Q200 266 232 292'],sus:['M92 150 172 154M308 124 228 150','M176 284 224 284'],
 smug:['M92 132 172 150M308 146 228 158','M170 282Q206 300 236 274'],happy:['M92 136 172 140M308 136 228 140','M164 272Q200 310 236 272'],
