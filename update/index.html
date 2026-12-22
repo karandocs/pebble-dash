@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Update Pebble</title>
+<meta name="description" content="Download the newest Pebble and load it from your phone.">
+<meta property="og:title" content="Update Pebble"><meta property="og:description" content="Download the newest Pebble and load it from your phone.">
+<meta name="theme-color" content="#9aa39b" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#202325" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#e9ebe8;--stone:#9aa39b;--ink:#16201d;--ink2:#3c4642;--card:#fff;--line:#d5d9d4;--eye:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#121416;--stone:#202325;--ink:#e3e4e1;--ink2:#a9aeab;--card:#1b1e20;--line:#2c3133;--eye:#9ba29f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+main,footer{max-width:680px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+header{background:var(--stone);padding:28px 20px 36px;text-align:center}
+header svg{display:block;width:210px;height:auto;margin:0 auto 10px}
+h1{font-size:clamp(34px,8vw,48px);line-height:1.05;letter-spacing:-.03em;font-weight:850;margin:0 0 10px;text-wrap:balance}
+header p{margin:0 auto;font-size:18px;max-width:28em}
+h2{font-size:clamp(26px,6vw,32px);letter-spacing:-.025em;line-height:1.12;margin:56px 0 12px;font-weight:850;text-wrap:balance}
+h3{font-size:21px;letter-spacing:-.01em;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px}.soft{color:var(--ink2)}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 0}
+.keys>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.keys svg{display:block;height:64px;width:auto;margin-bottom:12px}
+.keys b{display:block;font-size:18px;line-height:1.25;margin-bottom:4px}.keys span{color:var(--ink2);font-size:16px}
+ol.steps{list-style:none;margin:18px 0 0;padding:0;counter-reset:s}
+.steps>li{counter-increment:s;position:relative;padding:0 0 34px 56px}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:-4px;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:18px}
+.steps>li::after{content:"";position:absolute;left:18px;top:42px;bottom:12px;width:2px;background:var(--line)}
+.steps>li:last-child::after{display:none}.steps>li:last-child{padding-bottom:0}
+ul,.plain{margin:0 0 12px;padding-left:20px}li>ul:last-child,li>p:last-child{margin-bottom:0}
+ul li,.plain li{margin-bottom:6px}
+.chip{font:700 15px ui-monospace,Menlo,monospace;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px 7px;white-space:nowrap}
+.note{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:16px 18px;margin:14px 0 0}
+.note p:last-child{margin:0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:750;font-size:18px;line-height:1.35;padding:16px 36px 16px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:21px;width:10px;height:10px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(-135deg);top:26px}
+details>*:not(summary){color:var(--ink2)}details>:last-child{margin-bottom:18px}
+footer{margin-top:56px;padding-top:22px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+footer p{margin:0 0 4px}
+.lid{transform:scaleY(0);transform-box:fill-box;transform-origin:top;animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(0)}96%,98%{transform:scaleY(1)}}
+@media(max-width:420px){.keys{grid-template-columns:1fr}.keys>div{display:grid;grid-template-columns:84px 1fr;column-gap:14px;align-items:center}.keys svg{width:84px;height:auto;margin:0}}
+@media(prefers-reduced-motion:reduce){.lid{animation:none}html{scroll-behavior:auto}}
+.box{background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:24px;margin:28px 0 0;text-align:center}
+.box b{display:block;font-size:24px;letter-spacing:-.02em;line-height:1.2}.box p{margin:6px 0 0;color:var(--ink2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;border-radius:999px;padding:0 26px;min-height:52px;margin-top:16px}
+[hidden]{display:none!important}
+</style></head><body>
+
+<header>
+<svg viewBox="0 0 280 150" aria-hidden="true"><g fill="none" stroke="var(--ink)" stroke-linecap="round" stroke-width="13">
+<circle cx="88" cy="80" r="30" fill="var(--eye)" stroke="none"/><circle cx="192" cy="80" r="30" fill="var(--eye)" stroke="none"/>
+<circle cx="88" cy="84" r="14" fill="#16201d" stroke="none"/><circle cx="192" cy="84" r="14" fill="#16201d" stroke="none"/>
+<rect class="lid" x="56" y="48" width="64" height="64" fill="var(--stone)" stroke="none"/><rect class="lid" x="160" y="48" width="64" height="64" fill="var(--stone)" stroke="none"/>
+<path d="M52 38 112 58M228 38 168 58"/><path stroke-width="9" d="M112 138Q140 118 168 138"/></g></svg>
+<h1>Update Pebble</h1>
+<p>From your phone, next to the bike. No computer and no app.</p>
+</header>
+
+<main>
+<div class="box" role="status">
+<b id="what">Looking for updates…</b>
+<p id="more"></p>
+<a class="btn" id="get" hidden>Download</a>
+</div>
+<noscript><p>Turn on JavaScript to see if there is an update.</p></noscript>
+
+<h2>How to load an update</h2>
+<p class="soft">Read this first. On Pebble's Wi-Fi your phone has no internet, so keep this page open.</p>
+<ol class="steps">
+<li><h3>Download the file</h3><p>Use the button above, while you have internet. On iPhone it lands in the Files app. Don't unzip it.</p></li>
+<li><h3>Hold BOOT for 5 seconds</h3><p>Do it with Pebble plugged into the bike and running. Then join <span class="chip">Pebble-Setup</span> in your phone's Wi-Fi settings, with the password from WhatsApp.</p></li>
+<li><h3>Open his page</h3><p>Open <a class="chip" href="http://192.168.4.1">http://192.168.4.1</a> in Safari or Chrome. The page that pops up by itself sometimes can't pick files.</p></li>
+<li><h3>Load it</h3><p>Tap <b>Update Pebble</b>. It shows the version you have. Pick the file, tap <b>Load update</b> and keep the page open until it says “Done.” He restarts by himself.</p></li>
+</ol>
+
+<h2>Good to know</h2>
+<ul><li>He keeps your bike and your phone.</li>
+<li>He refuses a damaged file, or one that isn't made for him, and stays as he is.</li>
+<li>Updates are optional. He works fine without them.</li></ul>
+<p><a href="../setup/">Set up a new Pebble</a></p>
+</main>
+
+<footer><p>Pebble. Grumpy since 2026.</p><p>© 2026 karandocs. All rights reserved.</p><p>Not made by or connected to Royal Enfield.</p></footer>
+<script>
+const $=i=>document.getElementById(i);
+fetch('../latest.json',{cache:'no-store'}).then(async r=>{
+if(r.status==404){$('what').textContent='Pebble 1.0 is the latest';$('more').textContent='There is nothing to download right now.';return}
+if(!r.ok)throw 0;
+const v=await r.json(),n=String(v.version);
+$('what').textContent='Pebble '+n+' is here';
+$('more').textContent='From '+new Date(v.date).toLocaleDateString(undefined,{day:'numeric',month:'long',year:'numeric'});
+const a=$('get');a.href='../pebble-update.bin?v='+encodeURIComponent(n);a.download='pebble-'+n+'.bin';a.textContent='Download Pebble '+n;a.hidden=false;
+}).catch(()=>{$('what').textContent="Couldn't check for updates";$('more').textContent='Check your internet and reload this page.'});
+</script>
+</body></html>
