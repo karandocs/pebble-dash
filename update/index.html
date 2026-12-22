@@ -92,9 +92,9 @@ fetch('../latest.json',{cache:'no-store'}).then(async r=>{
 if(r.status==404){$('what').textContent='Pebble 1.0 is the latest';$('more').textContent='There is nothing to download right now.';return}
 if(!r.ok)throw 0;
 const v=await r.json(),n=String(v.version);
-$('what').textContent='Pebble '+n+' is here';
-$('more').textContent='From '+new Date(v.date).toLocaleDateString(undefined,{day:'numeric',month:'long',year:'numeric'});
-const a=$('get');a.href='../pebble-update.bin?v='+encodeURIComponent(n);a.download='pebble-'+n+'.bin';a.textContent='Download Pebble '+n;a.hidden=false;
+$('what').textContent='Latest: Pebble '+n;
+$('more').textContent='Already on '+n+'? Then you don\'t need it. His setup page shows your version under Update Pebble.';
+const a=$('get');a.href='../versions/pebble-'+encodeURIComponent(n)+'.bin';a.download='pebble-'+n+'.bin';a.textContent='Download Pebble '+n;a.hidden=false;
 }).catch(()=>{$('what').textContent="Couldn't check for updates";$('more').textContent='Check your internet and reload this page.'});
 </script>
 </body></html>
