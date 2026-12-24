@@ -32,12 +32,15 @@ img{display:block;width:100%;height:auto}
 .three{grid-template-columns:repeat(3,1fr)}
 .grid figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
 .grid figcaption{padding:16px 18px 18px}.grid p{margin:0;color:var(--ink2);font-size:16px}
+.tease{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.tease div{position:relative;border-radius:18px;overflow:hidden}
+.tease b{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:clamp(40px,9vw,64px);font-weight:850;line-height:1;text-shadow:0 2px 14px rgba(0,0,0,.55)}
 ul{margin:0 0 12px;padding-left:20px}ul li{margin-bottom:6px}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--ink);color:var(--bg)}
 .btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 footer{margin-top:60px;padding-top:22px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}footer p{margin:0 0 4px}
-@media(max-width:640px){.try,.grid,.three{grid-template-columns:1fr}.pads{justify-content:center}}
+@media(max-width:640px){.try,.grid,.three{grid-template-columns:1fr}.tease{grid-template-columns:1fr 1fr}.pads{justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
@@ -103,6 +106,14 @@ footer{margin-top:60px;padding-top:22px;padding-bottom:48px;border-top:1px solid
 
 <h2>And much more</h2>
 <p class="soft">This isn't everything. He has over a hundred things to say, faces you'll rarely catch, and a few surprises he saves for the right moment. We won't spoil them. You'll meet the rest of him while riding.</p>
+<div class="tease">
+<div><img src="img/tease1.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+<div><img src="img/tease2.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+<div><img src="img/tease3.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+<div><img src="img/tease4.webp" width="526" height="300" loading="lazy" alt="Pebble looking sideways and pointing at you, saying: I see everything."></div>
+<div><img src="img/tease5.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+<div><img src="img/tease6.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+</div>
 
 <h2>Next</h2>
 <div class="go"><a class="btn" href="../#get-pebble">Get a Pebble</a><a class="btn ghost" href="../setup/">Set him up</a><a class="btn ghost" href="../update/">Check for updates</a></div>
