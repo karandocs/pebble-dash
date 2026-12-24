@@ -14,6 +14,7 @@ nav{position:sticky;top:0;z-index:5;backdrop-filter:saturate(1.4) blur(14px);-we
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em;text-decoration:none;font-size:19px}
 .brand svg{width:30px;height:30px}
+.links{display:flex;align-items:center;gap:18px}.links>a:first-child{font-weight:700;font-size:16px;text-underline-offset:3px;padding:10px 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;border-radius:999px;padding:0 22px;min-height:48px;transition:transform .15s,box-shadow .15s;box-shadow:0 6px 20px var(--glow)}
 .btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(1px)}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
@@ -86,7 +87,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
 <nav><div class="wrap">
 <a class="brand" href="#top" aria-label="Pebble, top of page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--stone)"/><circle cx="13" cy="20" r="5" fill="var(--eye)"/><circle cx="27" cy="20" r="5" fill="var(--eye)"/><circle cx="13" cy="21" r="2.4" fill="#16201d"/><circle cx="27" cy="21" r="2.4" fill="#16201d"/><path d="M8 13l9 3M32 13l-9 3M15 30q5-3 10 0" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>Pebble</a>
-<a class="btn small" href="update/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>Get the update</span></a>
+<div class="links"><a href="tricks/">Pebble's tricks</a>
+<a class="btn small" href="update/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span>Get the update</span></a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
