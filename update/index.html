@@ -49,6 +49,7 @@ footer p{margin:0 0 4px}
 .box b{display:block;font-size:24px;letter-spacing:-.02em;line-height:1.2}.box p{margin:6px 0 0;color:var(--ink2)}
 .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;border-radius:999px;padding:0 26px;min-height:52px;margin-top:16px}
 [hidden]{display:none!important}
+.news{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;margin-top:14px}.news>:last-child{margin-bottom:0}
 nav{position:sticky;top:0;z-index:5;backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
 nav>div{max-width:1040px;margin:0 auto;padding:0 20px;height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:800;letter-spacing:-.01em;text-decoration:none;font-size:19px}.brand svg{width:30px;height:30px}
@@ -80,6 +81,20 @@ h2{scroll-margin-top:76px}
 </div>
 <noscript><p>Turn on JavaScript to see if there is an update.</p></noscript>
 
+<!-- One block per version, newest first. A block stays hidden until latest.json reaches its version, so it can be added before the release. -->
+<section id="news" hidden>
+<h2>What's new</h2>
+<div class="news" data-v="1.2"><h3>Pebble 1.2</h3>
+<ul><li>New looks for a cold and a hot engine</li>
+<li>Phone calls look different</li>
+<li>He keeps an eye on your petrol</li>
+<li>With an iPhone paired, he tells you the time through the day</li>
+<li>More to grumble about</li></ul>
+<p class="soft">The rest you'll find out while riding.</p></div>
+<div class="news" data-v="1.1"><h3>Pebble 1.1</h3>
+<ul><li>Small changes behind the scenes</li></ul></div>
+</section>
+
 <h2>How to load an update</h2>
 <p class="soft">Read this first. On Pebble's Wi-Fi your phone has no internet, so keep this page open.</p>
 <ol class="steps">
@@ -106,6 +121,8 @@ const v=await r.json(),n=String(v.version);
 $('what').textContent='Latest: Pebble '+n;
 $('more').textContent='Already on '+n+'? Then you don\'t need it. His setup page shows your version under Update Pebble.';
 const a=$('get');a.href='../versions/pebble-'+encodeURIComponent(n)+'.bin';a.download='pebble-'+n+'.bin';a.textContent='Download Pebble '+n;a.hidden=false;
+const num=x=>x.split('.').reduce((t,y)=>t*1000+ +y,0),out=[...document.querySelectorAll('.news')].filter(d=>!(d.hidden=num(d.dataset.v)>num(n)));
+$('news').hidden=!out.length;
 }).catch(()=>{$('what').textContent="Couldn't check for updates";$('more').textContent='Check your internet and reload this page.'});
 </script>
 </body></html>
