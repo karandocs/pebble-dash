@@ -84,7 +84,9 @@ main a,.owner a{text-underline-offset:3px}
 .start li{counter-increment:s;color:var(--ink2);border-top:2px solid var(--ink);padding-top:16px}
 .start li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;margin-bottom:12px}
 .start b{display:block;color:var(--ink);font-size:20px;line-height:1.25;margin-bottom:4px}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plans{display:grid;grid-template-columns:1fr 2fr;gap:18px}
+.plan .price b{font-size:34px;line-height:1.1;letter-spacing:-.02em;color:var(--ink);margin-right:4px}
+.all{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}.all h4{margin:0 0 6px;font-size:17px}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px}
 .plan p{margin:0 0 14px;color:var(--ink2)}
 .plan ul{margin:0;padding-left:20px}.plan li{margin-bottom:6px}
@@ -94,7 +96,7 @@ main a,.owner a{text-underline-offset:3px}
 .boardbox .own{margin:22px 0 0;font-size:16px}
 section{scroll-margin-top:62px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.pair{max-width:400px}.faces{grid-template-columns:1fr 1fr}.maps,.start{grid-template-columns:1fr}.start{gap:22px}.maps{gap:36px}}
-@media(max-width:760px){.hero{padding:28px 0 12px}section{padding:52px 0}.plans,.boardbox{grid-template-columns:1fr}.boardbox{padding:30px 24px;border-radius:26px}.plan{padding:24px}}
+@media(max-width:760px){.hero{padding:28px 0 12px}section{padding:52px 0}.plans,.boardbox,.all{grid-template-columns:1fr}.boardbox{padding:30px 24px;border-radius:26px}.plan{padding:24px}}
 @media(max-width:520px){.faces{grid-template-columns:1fr}.cta .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 </style></head><body>
@@ -177,7 +179,11 @@ section{scroll-margin-top:62px}
 <p class="sub">No subscription, no ads, no account.</p>
 <div class="plans">
 <div class="plan"><h3>Free</h3><p>Pebble on your dash, being himself.</p><ul><li>His face and his moods</li><li>His opinions, whether you asked or not</li></ul></div>
-<div class="plan"><h3>One small payment, once</h3><p>He feels the ride and knows your phone.</p><ul><li>Engine heat, petrol, traffic, stalls and the ride report</li><li>Calls, songs, calendar and the clock</li><li>The map</li></ul></div>
+<div class="plan"><h3>Everything</h3><p class="price"><b>₹199</b> early price. You pay once.</p>
+<div class="all">
+<div><h4>From your bike</h4><ul><li>Engine heat, cold and hot</li><li>Petrol range and low fuel</li><li>Traffic and every stop</li><li>Stalls, and he keeps count</li><li>Weak bike battery</li><li>Ride report with a grade</li><li>Joystick: poke him, change his colour</li></ul></div>
+<div><h4>From your phone</h4><ul><li>Who is calling</li><li>The song that plays</li><li>Calendar and reminders</li><li>The time, every hour</li><li>Low phone battery</li><li>A map that leads the way</li></ul></div>
+</div></div>
 </div>
 <p class="credit">With a Pebble board, everything in the app is free except the map, which needs just the phone.</p>
 </div></section>
