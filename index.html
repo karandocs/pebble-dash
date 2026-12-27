@@ -107,6 +107,27 @@ section{scroll-margin-top:62px}
 @media(max-width:760px){.duo{grid-template-columns:1fr}.next{padding:28px 22px;border-radius:26px}.hero{padding:28px 0 12px}section{padding:44px 0}.maps,.faces{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:4px 22px 10px;scroll-padding:22px}.maps figure,.faces figure{flex:0 0 78%;scroll-snap-align:start}.maps figure{flex-basis:70%}.big{margin-top:26px}.sub{margin-bottom:24px}.plans,.boardbox,.all{grid-template-columns:1fr}.boardbox{padding:30px 24px;border-radius:26px}.plan{padding:24px}}
 @media(max-width:520px){.bikes li{grid-template-columns:1fr}.bikes small{grid-column:1}.cta .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+.helm .tag{border-style:dashed;border-color:var(--ink2);background:none}.helm .sub{margin-bottom:28px}
+.hpick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 44px;align-items:stretch}
+.hmap{position:relative;overflow:hidden;border-radius:28px;border:1px solid var(--line);min-height:440px;background:#dee2da}
+.hmap picture img{position:absolute;left:50%;top:50%;width:760px;height:600px;max-width:none;transform:translate(-50%,-50%)}
+.hmap svg{display:block;width:100%;height:auto;overflow:visible}
+.hmap [data-h]{position:absolute;width:42px;margin:-20px 0 0 -21px;left:calc(50% + var(--x)*1px);top:calc(50% + var(--y)*1px)}
+.hyou{position:absolute;left:50%;top:50%;width:124px;margin:-78px 0 0 -62px;text-align:center}#hme{min-height:120px}
+.hyou b{display:inline-block;margin-top:6px;background:#16201d;color:#fff;font-size:15px;line-height:1;padding:8px 14px;border-radius:99px}
+#hpick{min-height:392px}#hpick fieldset{border:0;margin:0 0 16px;padding:0;min-width:0}#hpick legend{padding:0;margin:0 0 6px;font-weight:750;font-size:16px}
+#hpick fieldset>div{display:grid;gap:8px;grid-template-columns:repeat(5,1fr)}#hpick .hg-c>div{grid-template-columns:repeat(9,1fr);gap:0}#hpick .hg-v>div{grid-template-columns:repeat(9,1fr);gap:0}
+#hpick label{-webkit-tap-highlight-color:transparent;position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;cursor:pointer}
+#hpick input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.hg-s i,.hg-d i{display:flex;align-items:center;justify-content:center;width:100%;height:58px;border-radius:14px;border:1px solid var(--line);background:var(--card)}.hg-s i svg,.hg-d i svg{width:44px;overflow:visible}
+.hg-c i,.hg-v i{width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(127,135,130,.55)}
+.hg-s :checked+i,.hg-d :checked+i{box-shadow:0 0 0 2.5px var(--ink);border-color:transparent}.hg-c :checked+i,.hg-v :checked+i{box-shadow:0 0 0 3px var(--bg),0 0 0 5.5px var(--ink)}
+#hpick :focus-visible+i{outline:3px solid var(--ink);outline-offset:5px}
+#hany{border:0;font-family:inherit;font-size:17px;cursor:pointer}.hrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}.hrow p{margin:0;color:var(--ink2);font-size:16px;flex:1 1 200px;min-height:3.1em;display:flex;align-items:center}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:16px 44px;margin:30px 0 0}.who p{margin:0;display:flex;gap:14px;align-items:center;color:var(--ink2)}.who b{color:var(--ink)}.who [data-h]{flex:none;width:52px;min-height:50px}.who svg{display:block;overflow:visible}
+@media(max-width:360px){.hg-c i,.hg-v i{width:22px;height:22px}}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(prefers-color-scheme:dark){.hmap{background:#181b1d}.hyou b{background:#e3e4e1;color:#121416}}
+@media(max-width:760px){.hpick{grid-template-columns:1fr;gap:18px}.hmap{min-height:0;height:250px;border-radius:24px}.hyou{width:112px;margin:-72px 0 0 -56px}#hme{min-height:108px}.who{grid-template-columns:1fr;margin-top:24px}#hpick fieldset{margin-bottom:12px}.hg-s i,.hg-d i{height:52px}.hrow .btn{width:100%}.hrow p{flex-basis:100%;min-height:1.6em;order:-1;justify-content:center;text-align:center;font-size:15px}}
 h1{text-wrap:balance}h2{text-wrap:balance}
 .madras{vertical-align:-1.9px;margin:-6px 6px 0 0;color:#a5473a}@media(prefers-color-scheme:dark){.madras{color:#c9705f}}
 </style></head><body>
@@ -164,6 +185,20 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <p class="credit">He doesn't know about traffic jams or closed roads. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Overture Maps Foundation</p>
 </div></section>
 
+<section class="helm" id="helmet"><div class="wrap">
+<span class="tag">Coming later</span>
+<h2>Build your helmet. He'll judge it.</h2>
+<p class="sub">On other bikers' maps, you'll be a helmet. Make it your own: there are 1,620 to choose from. Go on, try some.</p>
+<div class="hpick">
+<div class="hmap" id="hmap"><picture><source srcset="img/helmet-map-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/helmet-map-light.webp" width="760" height="600" loading="lazy" alt="A map of the roads around Chennai, with your helmet in the middle and other bikers' helmets around it"></picture><span data-h="retro red stripes silver" style="--x:-118;--y:-74"></span><span data-h="" style="--x:-122;--y:62"></span><span data-h="open pink bolt ice" style="--x:96;--y:-84"></span><span data-h="race blue checks dark" style="--x:-212;--y:-128"></span><span data-h="adv green claws dark" style="--x:-30;--y:-190"></span><span data-h="adv black grumpy dark" style="--x:-24;--y:150"></span><span data-h="retro orange peaks gold" style="--x:-190;--y:178"></span><span data-h="open teal waves gold" style="--x:62;--y:192"></span><span data-h="" style="--x:-300;--y:10"></span><div class="hyou"><div id="hme"></div><b>You</b></div></div>
+<div><div id="hpick"></div>
+<div class="hrow"><button class="btn" id="hany" type="button">Surprise me</button><p id="hname"></p></div><span class="vh" id="hsay" aria-live="polite"></span></div>
+</div>
+<div class="who"><p><span data-h="adv orange none dark"></span><span><b>Rockstar</b> is the full version. Wear any helmet you build.</span></p><p><span data-h=""></span><span><b>Biker</b> is free. You wear the plain grey one, and can try on all the others.</span></p></div>
+<p class="credit">Example bikers. We're still building this, so it won't be in the app from day one. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Overture Maps Foundation</p>
+</div></section>
+<noscript><style>.helm{display:none}</style></noscript>
+
 <section id="feels"><div class="wrap">
 <h2>Smooth roads. He'll still complain.</h2>
 <p class="sub">Pebble hears what your bike says over its Wi-Fi and feels the road through your phone. He never makes it up.</p>
@@ -184,9 +219,9 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <section id="bikers"><div class="wrap"><div class="next duo">
 <div><span class="tag">Coming later</span>
 <h2>Say hi to the biker ahead.</h2>
-<p>When another Dashrock rider is close, a helmet shows up on your map. Send "Nice bike bro" or "Ride together?" with the joystick, no typing.</p>
+<p>When another Dashrock rider is close, their helmet shows up on your map. Send "Nice bike bro" or "Ride together?" with the joystick, no typing.</p>
 <p>It will be off until you switch it on, with no names and only a rough area. We're still building this, so it won't be in the app from day one.</p></div>
-<div class="round"><picture><source srcset="img/bikers-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/bikers-light.webp" width="526" height="300" loading="lazy" alt="A map with an orange helmet for a biker nearby, a short message from them, and Pebble in the corner"></picture><span>The bike's own part</span></div>
+<div class="round"><picture><source srcset="img/bikers-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/bikers-light.webp" width="526" height="300" loading="lazy" alt="A map with two bikers nearby, one in a purple helmet with flames and one in a teal helmet with mountains, the message: Ride together?, and Pebble in the corner"></picture><span>The bike's own part</span></div>
 </div></div></section>
 
 <section id="bikes"><div class="wrap">
@@ -263,4 +298,4 @@ let t=0;setInterval(()=>{t+=.04;$('drift').style.transform=`translateY(${Math.si
 // reveal on scroll
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach((el,k)=>{el.style.transitionDelay=(k%4)*70+'ms';io.observe(el)});
-</script></body></html>
+</script><script src="helmets.js" defer></script></body></html>
