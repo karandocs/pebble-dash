@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy policy for Pebble Dash</title>
+<meta name="description" content="What the Pebble Dash app for Android keeps, sends and deletes.">
+<meta property="og:title" content="Privacy policy for Pebble Dash"><meta property="og:description" content="What the app keeps, sends and deletes.">
+<meta name="theme-color" content="#9aa39b" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#202325" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#e9ebe8;--stone:#9aa39b;--ink:#16201d;--ink2:#3c4642;--card:#fff;--line:#d5d9d4;--eye:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#121416;--stone:#202325;--ink:#e3e4e1;--ink2:#a9aeab;--card:#1b1e20;--line:#2c3133;--eye:#9ba29f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+main,footer{max-width:680px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+header{background:var(--stone);padding:28px 20px 36px;text-align:center}
+header svg{display:block;width:210px;height:auto;margin:0 auto 10px}
+h1{font-size:clamp(34px,8vw,48px);line-height:1.05;letter-spacing:-.03em;font-weight:850;margin:0 0 10px;text-wrap:balance}
+header p{margin:0 auto;font-size:18px;max-width:28em}
+h2{font-size:clamp(26px,6vw,32px);letter-spacing:-.025em;line-height:1.12;margin:56px 0 12px;font-weight:850;text-wrap:balance}
+h3{font-size:21px;letter-spacing:-.01em;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 12px}.soft{color:var(--ink2)}
+.keys{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 0}
+.keys>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.keys svg{display:block;height:64px;width:auto;margin-bottom:12px}
+.keys b{display:block;font-size:18px;line-height:1.25;margin-bottom:4px}.keys span{color:var(--ink2);font-size:16px}
+ol.steps{list-style:none;margin:18px 0 0;padding:0;counter-reset:s}
+.steps>li{counter-increment:s;position:relative;padding:0 0 34px 56px}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:-4px;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:18px}
+.steps>li::after{content:"";position:absolute;left:18px;top:42px;bottom:12px;width:2px;background:var(--line)}
+.steps>li:last-child::after{display:none}.steps>li:last-child{padding-bottom:0}
+ul,.plain{margin:0 0 12px;padding-left:20px}li>ul:last-child,li>p:last-child{margin-bottom:0}
+ul li,.plain li{margin-bottom:6px}
+.chip{font:700 15px ui-monospace,Menlo,monospace;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px 7px;white-space:nowrap}
+.note{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:16px 18px;margin:14px 0 0}
+.note p:last-child{margin:0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:750;font-size:18px;line-height:1.35;padding:16px 36px 16px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:21px;width:10px;height:10px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(-135deg);top:26px}
+details>*:not(summary){color:var(--ink2)}details>:last-child{margin-bottom:18px}
+footer{margin-top:56px;padding-top:22px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+footer p{margin:0 0 4px}
+.lid{transform:scaleY(0);transform-box:fill-box;transform-origin:top;animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(0)}96%,98%{transform:scaleY(1)}}
+@media(max-width:420px){.keys{grid-template-columns:1fr}.keys>div{display:grid;grid-template-columns:84px 1fr;column-gap:14px;align-items:center}.keys svg{width:84px;height:auto;margin:0}}
+@media(prefers-reduced-motion:reduce){.lid{animation:none}html{scroll-behavior:auto}}
+nav{position:sticky;top:0;z-index:5;backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);background:var(--bg);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+nav>div{max-width:1040px;margin:0 auto;padding:0 20px;min-height:60px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:800;letter-spacing:-.01em;text-decoration:none;font-size:19px}.brand svg{width:30px;height:30px}
+.links{display:flex;gap:4px}.links a{display:flex;align-items:center;min-height:44px;padding:0 9px;font-weight:700;font-size:16px;text-decoration:none}
+.links a:hover,.links [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+h2{scroll-margin-top:76px}
+@media(max-width:400px){nav>div{padding:0 14px;column-gap:6px}.brand{gap:8px}.links{gap:0}.links a{padding:0 7px}}
+@media(max-width:340px){.links a{padding:0 5px;font-size:15px}}
+</style></head><body>
+<nav aria-label="Main"><div>
+<a class="brand" href="../" aria-label="Pebble, home page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--stone)"/><circle cx="13" cy="20" r="5" fill="var(--eye)"/><circle cx="27" cy="20" r="5" fill="var(--eye)"/><circle cx="13" cy="21" r="2.4" fill="#16201d"/><circle cx="27" cy="21" r="2.4" fill="#16201d"/><path d="M8 13l9 3M32 13l-9 3M15 30q5-3 10 0" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>Pebble</a>
+<div class="links"><a href="../tricks/">Tricks</a><a href="../setup/">Setup</a><a href="../update/">Update</a></div>
+</div></nav>
+
+<header>
+<svg viewBox="0 0 280 150" aria-hidden="true"><g fill="none" stroke="var(--ink)" stroke-linecap="round" stroke-width="13">
+<circle cx="88" cy="80" r="30" fill="var(--eye)" stroke="none"/><circle cx="192" cy="80" r="30" fill="var(--eye)" stroke="none"/>
+<circle cx="88" cy="84" r="14" fill="#16201d" stroke="none"/><circle cx="192" cy="84" r="14" fill="#16201d" stroke="none"/>
+<rect class="lid" x="56" y="48" width="64" height="64" fill="var(--stone)" stroke="none"/><rect class="lid" x="160" y="48" width="64" height="64" fill="var(--stone)" stroke="none"/>
+<path d="M52 38 112 58M228 38 168 58"/><path stroke-width="9" d="M112 138Q140 118 168 138"/></g></svg>
+<h1>Privacy policy</h1>
+<p>For the Pebble Dash app on Android, made by Seventh Gear (karandocs). From 27 December 2026.</p>
+</header>
+
+<main>
+<h2>The short version</h2>
+<p>Everything stays on your phone, unless you say yes to sending your rides. No account, no ads, no tracking, and nothing is sold.</p>
+
+<h2>What the app uses on your phone</h2>
+<ul>
+<li><b>Calls, songs, calendar and reminders</b>, if you allow notification access. Shown on your dash, then forgotten. Never stored, never sent. Messages are not read.</li>
+<li><b>Your bike's Wi-Fi</b>: its name, its password and which access point it is. Kept on your phone, never sent to us.</li>
+<li><b>Location permission</b>: Android asks for it before an app may see Wi-Fi names. The app does not look at where you are.</li>
+<li><b>Bluetooth</b>, to reach a Pebble board.</li>
+<li><b>A ride log</b>: what the bike and Pebble did, without names. It stays on your phone, unless you share it yourself or agree to the next part.</li>
+</ul>
+
+<h2>If you say yes to sending your rides</h2>
+<p>The app asks once. Without a yes, nothing is sent. The rides are used to fix problems and to teach Pebble more about the bike, for nothing else.</p>
+<h3>Sent</h3>
+<ul>
+<li>What the bike tells him: engine heat, petrol, battery, stops, buttons, settings and codes nobody has explained yet</li>
+<li>His moods, and trouble with the connection or the picture</li>
+<li>That a call came and when, but not who called</li>
+<li>The date, your phone's model, Android version, battery and Wi-Fi signal, and the app's version</li>
+<li>A random number that keeps your rides together. It isn't made from your phone, your bike or you</li>
+</ul>
+<h3>Never sent</h3>
+<ul>
+<li>Where you are or were</li>
+<li>Names, phone numbers, songs, calendar or messages</li>
+<li>Your bike's Wi-Fi name and password, its chassis number and serial number</li>
+</ul>
+
+<h2>Where it goes, and for how long</h2>
+<p>Encrypted on the way, to a service we run at <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. Cloudflare sees your internet address while the ride arrives, like every website does. We don't store it. Only the maker of Pebble can read the rides, and they are not given to anyone else.</p>
+<p>Rides are deleted after one year.</p>
+
+<h2>Stop, or delete</h2>
+<p>In the app, open Settings and tap <b>Send my rides</b>. <b>Stop sending</b> ends it. <b>Stop and delete</b> also deletes everything you sent, from the service straight away once your phone has internet, and from our own copy the next time we fetch rides. Cloudflare's safety copies of the service forget it within 30 days.</p>
+<p>If you remove the app first, its random number is gone, so we can't tell which rides were yours. They go after a year like all others.</p>
+
+<h2>Paying</h2>
+<p>If you unlock the full version, Google Play takes the payment. We don't see your card or bank details. Google's own payment part inside the app reports to Google how it is working.</p>
+
+<h2>Questions</h2>
+<p>Write to us on <a href="https://github.com/karandocs/pebble-dash/issues">the project's page</a>. It is public, so leave out anything private. If this policy changes, the new one is on this page. Before the app sends anything that isn't on the list above, it asks you again.</p>
+</main>
+
+<footer><p>Pebble. Grumpy since 2026.</p><p>© 2026 karandocs. All rights reserved.</p><p>Not made by or connected to Royal Enfield.</p></footer>
+</body></html>
