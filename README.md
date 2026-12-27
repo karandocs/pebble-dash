@@ -1,4 +1,4 @@
-# Pebble
+# Dashrock
 
 Homepage, for the Android app (called Dashrock on Google Play, the rock is still Pebble): https://karandocs.github.io/pebble-dash/
 

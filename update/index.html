@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Update Pebble</title>
-<meta name="description" content="Download the newest Pebble and load it from your phone.">
-<meta property="og:title" content="Update Pebble"><meta property="og:description" content="Download the newest Pebble and load it from your phone.">
+<title>Update your Dashrock board</title>
+<meta name="description" content="Download the newest version for your board and load it from your phone.">
+<meta property="og:title" content="Update your Dashrock board"><meta property="og:description" content="Download the newest version for your board and load it from your phone.">
 <meta name="theme-color" content="#9aa39b" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#202325" media="(prefers-color-scheme: dark)">
 <style>
 :root{--bg:#e9ebe8;--stone:#9aa39b;--ink:#16201d;--ink2:#3c4642;--card:#fff;--line:#d5d9d4;--eye:#fff}
@@ -56,12 +56,12 @@ nav>div{max-width:1040px;margin:0 auto;padding:0 20px;min-height:60px;display:fl
 .links{display:flex;gap:4px}.links a{display:flex;align-items:center;min-height:44px;padding:0 9px;font-weight:700;font-size:16px;text-decoration:none}
 .links a:hover,.links [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 h2{scroll-margin-top:76px}
-@media(max-width:400px){nav>div{padding:0 14px;column-gap:6px}.brand{gap:8px}.links{gap:0}.links a{padding:0 7px}}
-@media(max-width:360px){nav>div{padding:0 10px;column-gap:0}.brand{font-size:17px;gap:6px}.brand svg{width:26px;height:26px}.links a{padding:0 4px;font-size:14px}}
+@media(max-width:470px){nav>div{padding:0 14px;column-gap:4px}.brand{font-size:18px;gap:7px}.brand svg{width:28px;height:28px}.links{gap:0}.links a{padding:0 6px;font-size:14.5px}}
+@media(max-width:385px){nav>div{padding:0 10px;column-gap:0}.brand{font-size:16px;gap:5px}.brand svg{width:22px;height:22px}.links a{padding:0 3.5px;font-size:13px}}
 .madras{vertical-align:-1.9px;margin:-6px 6px 0 0;color:#a5473a}@media(prefers-color-scheme:dark){.madras{color:#c9705f}}
 </style></head><body>
 <nav aria-label="Main"><div>
-<a class="brand" href="../" aria-label="Pebble, home page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--stone)"/><circle cx="13" cy="20" r="5" fill="var(--eye)"/><circle cx="27" cy="20" r="5" fill="var(--eye)"/><circle cx="13" cy="21" r="2.4" fill="#16201d"/><circle cx="27" cy="21" r="2.4" fill="#16201d"/><path d="M8 13l9 3M32 13l-9 3M15 30q5-3 10 0" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>Pebble</a>
+<a class="brand" href="../" aria-label="Dashrock, home page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--stone)"/><circle cx="13" cy="20" r="5" fill="var(--eye)"/><circle cx="27" cy="20" r="5" fill="var(--eye)"/><circle cx="13" cy="21" r="2.4" fill="#16201d"/><circle cx="27" cy="21" r="2.4" fill="#16201d"/><path d="M8 13l9 3M32 13l-9 3M15 30q5-3 10 0" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>Dashrock</a>
 <div class="links"><a href="../board/">Board</a><a href="../tricks/">Tricks</a><a href="../setup/">Setup</a><a href="../update/" aria-current="page">Update</a></div>
 </div></nav>
 
@@ -71,7 +71,7 @@ h2{scroll-margin-top:76px}
 <circle cx="88" cy="84" r="14" fill="#16201d" stroke="none"/><circle cx="192" cy="84" r="14" fill="#16201d" stroke="none"/>
 <rect class="lid" x="56" y="48" width="64" height="64" fill="var(--stone)" stroke="none"/><rect class="lid" x="160" y="48" width="64" height="64" fill="var(--stone)" stroke="none"/>
 <path d="M52 38 112 58M228 38 168 58"/><path stroke-width="9" d="M112 138Q140 118 168 138"/></g></svg>
-<h1>Update Pebble</h1>
+<h1>Update your Dashrock board</h1>
 <p>From your phone, next to the bike. No computer and no app.</p>
 </header>
 
@@ -86,14 +86,14 @@ h2{scroll-margin-top:76px}
 <!-- One block per version, newest first. A block stays hidden until latest.json reaches its version, so it can be added before the release. -->
 <section id="news" hidden>
 <h2>What's new</h2>
-<div class="news" data-v="1.2"><h3>Pebble 1.2</h3>
+<div class="news" data-v="1.2"><h3>Version 1.2</h3>
 <ul><li>New looks for a cold and a hot engine</li>
 <li>Phone calls look different</li>
 <li>He keeps an eye on your petrol</li>
 <li>With an iPhone paired, he tells you the time through the day</li>
 <li>More to grumble about</li></ul>
 <p class="soft">The rest you'll find out while riding.</p></div>
-<div class="news" data-v="1.1"><h3>Pebble 1.1</h3>
+<div class="news" data-v="1.1"><h3>Version 1.1</h3>
 <ul><li>Small changes behind the scenes</li></ul></div>
 </section>
 
@@ -110,19 +110,19 @@ h2{scroll-margin-top:76px}
 <ul><li>He keeps your bike and your phone.</li>
 <li>He refuses a damaged file, or one that isn't made for him, and stays as he is.</li>
 <li>Updates are optional. He works fine without them.</li></ul>
-<p><a href="../setup/">Set up a new Pebble</a></p>
+<p><a href="../setup/">Set up a new board</a></p>
 </main>
 
-<footer><p>Pebble. Grumpy since 2026.</p><p><svg class="madras" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M7.8 21.5V5.2h8.4v16.3zM7 4.4 12 .6l5 3.8zM9.2 8.9a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0zM11.6 7h.8v1.6h1.4v.8h-2.2zM10.6 17h2.8v4.5h-2.8zM9.6 13.4h1.3v2h-1.3zM13.1 13.4h1.3v2h-1.3zM.8 21.5v-6.7H7v6.7zM17 21.5v-6.7h6.2v6.7zM.2 14l1.6-2.4H7V14zM17 14v-2.4h5.2l1.6 2.4zM2 16.6h1.3v2.6h-1.3zM4.6 16.6h1.3v2.6h-1.3zM18.1 16.6h1.3v2.6h-1.3zM20.7 16.6h1.3v2.6h-1.3z"/></svg>Made in Madras</p><p>© 2026 karandocs. All rights reserved.</p><p>Not made by or connected to Royal Enfield.</p></footer>
+<footer><p>Dashrock, with Pebble. Grumpy since 2026.</p><p><svg class="madras" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M7.8 21.5V5.2h8.4v16.3zM7 4.4 12 .6l5 3.8zM9.2 8.9a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0zM11.6 7h.8v1.6h1.4v.8h-2.2zM10.6 17h2.8v4.5h-2.8zM9.6 13.4h1.3v2h-1.3zM13.1 13.4h1.3v2h-1.3zM.8 21.5v-6.7H7v6.7zM17 21.5v-6.7h6.2v6.7zM.2 14l1.6-2.4H7V14zM17 14v-2.4h5.2l1.6 2.4zM2 16.6h1.3v2.6h-1.3zM4.6 16.6h1.3v2.6h-1.3zM18.1 16.6h1.3v2.6h-1.3zM20.7 16.6h1.3v2.6h-1.3z"/></svg>Made in Madras</p><p>© 2026 karandocs. All rights reserved.</p><p>Not made by or connected to Royal Enfield.</p></footer>
 <script>
 const $=i=>document.getElementById(i);
 fetch('../latest.json',{cache:'no-store'}).then(async r=>{
-if(r.status==404){$('what').textContent='Pebble 1.0 is the latest';$('more').textContent='There is nothing to download right now.';return}
+if(r.status==404){$('what').textContent='Version 1.0 is the latest';$('more').textContent='There is nothing to download right now.';return}
 if(!r.ok)throw 0;
 const v=await r.json(),n=String(v.version);
-$('what').textContent='Latest: Pebble '+n;
+$('what').textContent='Latest: version '+n;
 $('more').textContent='Already on '+n+'? Then you don\'t need it. His setup page shows your version under Update Pebble.';
-const a=$('get');a.href='../versions/pebble-'+encodeURIComponent(n)+'.bin';a.download='pebble-'+n+'.bin';a.textContent='Download Pebble '+n;a.hidden=false;
+const a=$('get');a.href='../versions/pebble-'+encodeURIComponent(n)+'.bin';a.download='pebble-'+n+'.bin';a.textContent='Download version '+n;a.hidden=false;
 const num=x=>x.split('.').reduce((t,y)=>t*1000+ +y,0),out=[...document.querySelectorAll('.news')].filter(d=>!(d.hidden=num(d.dataset.v)>num(n)));
 $('news').hidden=!out.length;
 }).catch(()=>{$('what').textContent="Couldn't check for updates";$('more').textContent='Check your internet and reload this page.'});
