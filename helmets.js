@@ -39,10 +39,12 @@ function still(){document.querySelectorAll('[data-h]').forEach(e=>{const [s,c,d,
 const any=(o,not)=>{const k=Object.keys(o).filter(x=>x!=not);return k[Math.floor(Math.random()*k.length)]};
 // Left alone, it changes one thing at a time, only while it is on the screen, and stops for good at the first touch
 let left=14,timer,step=0;const stop=()=>{left=0;clearInterval(timer)};
+// once somebody made one of their own, the button to wear it comes up
+const mine=()=>{$('wear').hidden=false;sec.classList.add('picked')};
 const tick=()=>{if(--left<0||calm.matches)return stop();const [k,,o]=G[[2,1,0,3][step++%4]];me[k]=any(o,me[k]);draw(1)};
 const sec=box.closest('section');for(const e of ['pointerdown','keydown','focusin'])sec.addEventListener(e,stop);
-box.addEventListener('change',e=>{stop();me[e.target.name[2]]=e.target.value;draw(2)});
-$('hany').addEventListener('click',()=>{stop();for(const [k,,o] of G)me[k]=any(o,me[k]);draw(2);$('hsay').textContent=$('hname').textContent});
+box.addEventListener('change',e=>{stop();me[e.target.name[2]]=e.target.value;draw(2);mine()});
+$('hany').addEventListener('click',()=>{stop();for(const [k,,o] of G)me[k]=any(o,me[k]);draw(2);mine();$('hsay').textContent=$('hname').textContent});
 night.addEventListener('change',()=>{draw();still()});
 new IntersectionObserver(([e])=>{clearInterval(timer);if(e.isIntersecting&&left>0)timer=setInterval(tick,4500)},{threshold:.6}).observe($('hmap'));
 draw();still();
