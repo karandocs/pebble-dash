@@ -72,22 +72,22 @@ h2{scroll-margin-top:76px}
 
 <main>
 <h2>The short version</h2>
-<p>We get nothing from your phone, unless you say yes to sending your rides, or write to us in the app. The map does use the internet, to look up places and download the roads for a trip. No account, no ads, no tracking, and nothing is sold.</p>
+<p>Your rides are sent to us only if you say yes, feedback only when you tap Send, and other riders see your rough area only if you switch on Bikers nearby or Open to ride. The map uses the internet, to look up places and download the roads for a trip. You don't sign up for anything to use the app, and we don't sell your data.</p>
 
 <h2>What the app uses on your phone</h2>
 <ul>
 <li><b>Calls, songs, calendar and reminders</b>, if you allow notification access. Shown on your dash, then forgotten. Never stored, never sent. Messages are not read.</li>
 <li><b>Your bike's Wi-Fi</b>: its name, its password and which access point it is. Kept on your phone, never sent to us.</li>
-<li><b>Where you are</b>, while the map leads you somewhere, and on every ride if you switch on <b>Feel the road</b>, so Pebble can react to bends, hills, braking and the sun. All of it is worked out on your phone, also with the screen off. Your position stays there and is not in the ride log.</li>
+<li><b>Where you are</b>, while the map leads you somewhere, and on every ride if you switch on <b>Feel the road</b>, so the rock can react to bends, hills, braking and the sun. All of it is worked out on your phone, also with the screen off. Your position is not in the ride log and is never sent, except as a rough square if you switch on Bikers nearby or Open to ride.</li>
 <li><b>Places you search for or share to the app</b>: kept on your phone, never sent to us. With internet, the words you search for are looked up by your phone's own address service, on most phones Google's. If you share a place from a maps app, its link may be opened at Google Maps, and its name or address looked up the same way.</li>
 <li><b>The map for a trip</b> is downloaded from GitHub in pieces of about 27 km. GitHub sees which pieces, so roughly which area you ride in, and your internet address, like any website you open. It does not get the place itself or your position. See <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
 <li><b>Location permission</b>: for the map, for Feel the road, and because Android asks for it before an app may see Wi-Fi names.</li>
 <li><b>Bluetooth</b>, to reach a Dashrock board.</li>
-<li><b>A ride log</b>: what the bike and Pebble did, without names. It stays on your phone, unless you share it yourself or agree to the next part.</li>
+<li><b>A ride log</b>: what the bike and the rock did, without names. It stays on your phone, unless you share it yourself or agree to the next part.</li>
 </ul>
 
 <h2>If you say yes to sending your rides</h2>
-<p>The app asks once. Without a yes, nothing is sent. The rides are used to fix problems and to teach Pebble more about the bike, for nothing else.</p>
+<p>The app asks once. Without a yes, nothing is sent. The rides are used to fix problems and to teach the rock more about the bike, for nothing else.</p>
 <h3>Sent</h3>
 <ul>
 <li>What the bike tells him: engine heat, petrol, battery, stops, buttons, settings and codes nobody has explained yet</li>
@@ -103,6 +103,22 @@ h2{scroll-margin-top:76px}
 <li>Your bike's Wi-Fi name and password, its chassis number and serial number</li>
 </ul>
 
+<h2>If you switch on Bikers nearby or Open to ride</h2>
+<p>Both are off until you say yes, and only for people of 18 or older. Other riders with the app who switched it on too see you, and you see them.</p>
+<h3>Sent</h3>
+<ul>
+<li><b>Bikers nearby</b>, only while you ride: which square of about 3 km you are in, and that you have the full version. Not within 3 km of where a ride starts, or of your home if you set it</li>
+<li><b>Open to ride</b>, for the hours you pick, also when you are parked or at home: which square of about 5 km you are in (10 km where few people live), what you want to do, for how long, your bike if you told it, and whether you have the full version</li>
+<li>The ready-made texts you pick, a public place you suggest to meet, and once you both agree, how many km you still have to go</li>
+<li>A random number of your phone, so that a block lasts. It isn't made from your phone, your bike or you, and other riders never see it</li>
+</ul>
+<h3>Never sent</h3>
+<ul><li>Your name, your number, your exact place, or words you typed yourself</li></ul>
+<h3>Where it goes, and for how long</h3>
+<p>To the same service at Cloudflare, encrypted on the way. It passes these things on and stores none of them. When you stop, or your phone is offline for a while, you are gone from it.</p>
+<p>Two things are kept. Who blocked whom, as two scrambled numbers, so you never see each other again. And a report, if somebody sends one: the reason, which ready-made texts you two sent, and the two scrambled numbers. Reports are deleted after 30 days. Somebody who is reported for good reason can be shut out.</p>
+<p>We don't know who the other riders are and can't check them. Meet only where other people are. In danger, call 112.</p>
+
 <h2>If you write to us</h2>
 <p>In the app, <b>Settings</b>, <b>Send feedback</b>. Nothing is sent until you tap <b>Send</b>. The screen shows what goes along:</p>
 <ul>
@@ -112,7 +128,7 @@ h2{scroll-margin-top:76px}
 </ul>
 <p>Where you are, your name and your ride log are not sent with it. We use your words to fix and improve the app, and the contact only to answer you.</p>
 
-<h2>Where it goes, and for how long</h2>
+<h2>Where your rides and feedback go, and for how long</h2>
 <p>Encrypted on the way, to a service we run at <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. Cloudflare sees your internet address while it arrives, like every website does. We don't store it. Only the maker of Dashrock can read your rides and your feedback, and they are not given to anyone else.</p>
 <p>Rides and feedback are deleted after one year.</p>
 
@@ -121,6 +137,9 @@ h2{scroll-margin-top:76px}
 <p>For feedback, open <b>Send feedback</b> and tap <b>Delete what I sent</b>. It goes from the service straight away, and from our own copy the next time we fetch feedback.</p>
 <p>If you remove the app first, its random numbers are gone, so we can't tell what was yours. It goes after a year like everything else.</p>
 
+<h2>If you ask for early access or a board</h2>
+<p>The buttons on this website open a Google form. What you write there comes to us through Google. We use it to answer you, to let you into the test or to send you a board. To have it deleted, tell us when we write to you. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
 <h2>Paying</h2>
 <p>If you unlock the full version, Google Play takes the payment. We don't see your card or bank details. Google's own payment part inside the app reports to Google how it is working.</p>
 
@@ -128,5 +147,5 @@ h2{scroll-margin-top:76px}
 <p>In the app, use <b>Send feedback</b>: only we can read it. Or write to us on <a href="https://github.com/karandocs/pebble-dash/issues">the project's page</a>. It is public, so leave out anything private. If this policy changes, the new one is on this page. Before the app sends anything that isn't on the list above, it asks you again.</p>
 </main>
 
-<footer><p>Dashrock, with Pebble. Grumpy since 2026.</p><p><svg class="madras" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M7.8 21.5V5.2h8.4v16.3zM7 4.4 12 .6l5 3.8zM9.2 8.9a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0zM11.6 7h.8v1.6h1.4v.8h-2.2zM10.6 17h2.8v4.5h-2.8zM9.6 13.4h1.3v2h-1.3zM13.1 13.4h1.3v2h-1.3zM.8 21.5v-6.7H7v6.7zM17 21.5v-6.7h6.2v6.7zM.2 14l1.6-2.4H7V14zM17 14v-2.4h5.2l1.6 2.4zM2 16.6h1.3v2.6h-1.3zM4.6 16.6h1.3v2.6h-1.3zM18.1 16.6h1.3v2.6h-1.3zM20.7 16.6h1.3v2.6h-1.3z"/></svg>Made in Madras</p><p>© 2026 karandocs. All rights reserved.</p><p>Not made by or connected to Royal Enfield.</p></footer>
+<footer><p>Dashrock</p><p><svg class="madras" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M7.8 21.5V5.2h8.4v16.3zM7 4.4 12 .6l5 3.8zM9.2 8.9a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0 -5.6 0zM11.6 7h.8v1.6h1.4v.8h-2.2zM10.6 17h2.8v4.5h-2.8zM9.6 13.4h1.3v2h-1.3zM13.1 13.4h1.3v2h-1.3zM.8 21.5v-6.7H7v6.7zM17 21.5v-6.7h6.2v6.7zM.2 14l1.6-2.4H7V14zM17 14v-2.4h5.2l1.6 2.4zM2 16.6h1.3v2.6h-1.3zM4.6 16.6h1.3v2.6h-1.3zM18.1 16.6h1.3v2.6h-1.3zM20.7 16.6h1.3v2.6h-1.3z"/></svg>Made in Madras</p><p>© 2026 karandocs. All rights reserved.</p><p>Not made by or connected to Royal Enfield.</p></footer>
 </body></html>
