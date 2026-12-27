@@ -1,6 +1,8 @@
-# Pebble updates
+# Pebble
 
-Download page: https://karandocs.github.io/pebble-dash/
+Homepage, for the Android app: https://karandocs.github.io/pebble-dash/
+
+The board: https://karandocs.github.io/pebble-dash/board/, and its updates: https://karandocs.github.io/pebble-dash/update/
 
 `pebble-update.bin` is always the newest version, the file you load from the setup page. Older ones are in `versions/`.
 
