@@ -72,13 +72,13 @@ h2{scroll-margin-top:76px}
 
 <main>
 <h2>The short version</h2>
-<p>Your rides are sent to us only if you say yes. The map uses the internet, to look up places and download the roads for a trip. You don't sign up for anything to use the app, and we don't sell your data.</p>
+<p>Your rides are sent to us only if you say yes, and other riders see your rough area only if you switch on Bikers nearby or Open to ride. The map uses the internet, to look up places and download the roads for a trip. You don't sign up for anything to use the app, and we don't sell your data.</p>
 
 <h2>What the app uses on your phone</h2>
 <ul>
 <li><b>Calls, songs, calendar and reminders</b>, if you allow notification access. Shown on your dash, then forgotten. Never stored, never sent. Messages are not read.</li>
 <li><b>Your bike's Wi-Fi</b>: its name, its password and which access point it is. Kept on your phone, never sent to us.</li>
-<li><b>Where you are</b>, while the map leads you somewhere, and on every ride if you switch on <b>Feel the road</b>, so Pebble can react to bends, hills, braking and the sun. All of it is worked out on your phone, also with the screen off. Your position stays there and is not in the ride log.</li>
+<li><b>Where you are</b>, while the map leads you somewhere, and on every ride if you switch on <b>Feel the road</b>, so Pebble can react to bends, hills, braking and the sun. All of it is worked out on your phone, also with the screen off. Your position is not in the ride log and is never sent, except as a rough square if you switch on Bikers nearby or Open to ride.</li>
 <li><b>Places you search for or share to the app</b>: kept on your phone, never sent to us. With internet, the words you search for are looked up by your phone's own address service, on most phones Google's. If you share a place from a maps app, its link may be opened at Google Maps, and its name or address looked up the same way.</li>
 <li><b>The map for a trip</b> is downloaded from GitHub in pieces of about 27 km. GitHub sees which pieces, so roughly which area you ride in, and your internet address, like any website you open. It does not get the place itself or your position. See <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
 <li><b>Location permission</b>: for the map, for Feel the road, and because Android asks for it before an app may see Wi-Fi names.</li>
@@ -103,7 +103,23 @@ h2{scroll-margin-top:76px}
 <li>Your bike's Wi-Fi name and password, its chassis number and serial number</li>
 </ul>
 
-<h2>Where it goes, and for how long</h2>
+<h2>If you switch on Bikers nearby or Open to ride</h2>
+<p>Both are off until you say yes, and only for people of 18 or older. Other riders with the app who switched it on too see you, and you see them.</p>
+<h3>Sent</h3>
+<ul>
+<li><b>Bikers nearby</b>, only while you ride: which square of about 3 km you are in, and that you have the full version. Not within 3 km of where a ride starts, or of your home if you set it</li>
+<li><b>Open to ride</b>, for the hours you pick, also when you are parked or at home: which square of about 5 km you are in (10 km where few people live), what you want to do, for how long, your bike if you told it, and whether you have the full version</li>
+<li>The ready-made texts you pick, a public place you suggest to meet, and once you both agree, how many km you still have to go</li>
+<li>A random number of your phone, so that a block lasts. It isn't made from your phone, your bike or you, and other riders never see it</li>
+</ul>
+<h3>Never sent</h3>
+<ul><li>Your name, your number, your exact place, or words you typed yourself</li></ul>
+<h3>Where it goes, and for how long</h3>
+<p>To the same service at Cloudflare, encrypted on the way. It passes these things on and stores none of them. When you stop, or your phone is offline for a while, you are gone from it.</p>
+<p>Two things are kept. Who blocked whom, as two scrambled numbers, so you never see each other again. And a report, if somebody sends one: the reason, which ready-made texts you two sent, and the two scrambled numbers. Reports are deleted after 30 days. Somebody who is reported for good reason can be shut out.</p>
+<p>We don't know who the other riders are and can't check them. Meet only where other people are. In danger, call 112.</p>
+
+<h2>Where your rides go, and for how long</h2>
 <p>Encrypted on the way, to a service we run at <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. Cloudflare sees your internet address while the ride arrives, like every website does. We don't store it. Only the maker of Dashrock can read the rides, and they are not given to anyone else.</p>
 <p>Rides are deleted after one year.</p>
 
