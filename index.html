@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Pebble · A grumpy rock for your Himalayan 450</title>
-<meta name="description" content="Pebble is a grumpy rock who lives on your Himalayan 450's Tripper dash. The Android app is coming, and it needs just your phone.">
-<meta property="og:title" content="Pebble"><meta property="og:description" content="A grumpy rock on your Himalayan 450's dash. All he needs is your Android phone. Coming to Google Play.">
+<title>Pebble · A grumpy rock for your Tripper Dash</title>
+<meta name="description" content="Pebble is a grumpy rock for the round Tripper Dash on the Himalayan 450, Guerrilla 450 and Bear 650. The Android app is coming, and it needs just your phone.">
+<meta property="og:title" content="Pebble"><meta property="og:description" content="A grumpy rock on your bike's round Tripper Dash. All he needs is your Android phone. Coming to Google Play.">
 <meta name="theme-color" content="#e9ebe8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
 <script>/* the board had this page before: old links to it still arrive */
 if(['#get-pebble','#how','#update'].includes(location.hash))location.replace('board/'+location.hash)</script>
@@ -57,7 +57,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
 .status{display:flex;align-items:center;gap:10px;margin:0 0 22px;font-weight:700}
 .status i{flex:none;width:11px;height:11px;border-radius:50%;background:#2f9a5f}
-.owner{margin:20px 0 0;font-size:15.5px;color:var(--ink2)}
+.owner{margin:14px 0 0;font-size:15.5px;color:var(--ink2)}
 main a,.owner a{text-underline-offset:3px}
 .pair{position:relative;max-width:520px;width:100%;margin:0 auto;padding-bottom:9%}
 .pair .dash{margin:0;max-width:none;width:82%}
@@ -84,6 +84,10 @@ main a,.owner a{text-underline-offset:3px}
 .start li{counter-increment:s;color:var(--ink2);border-top:2px solid var(--ink);padding-top:16px}
 .start li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;margin-bottom:12px}
 .start b{display:block;color:var(--ink);font-size:20px;line-height:1.25;margin-bottom:4px}
+.bikes{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.bikes li{display:grid;grid-template-columns:1fr 1fr;gap:2px 20px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.bikes b{font-size:21px;letter-spacing:-.01em;line-height:1.25}.bikes span,.bikes small{color:var(--ink2)}.bikes small{grid-column:2;font-size:15px}
+.bikes .yes{color:var(--ink);font-weight:700}.bikes .yes::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:#2f9a5f;margin-right:9px}
 .plans{display:grid;grid-template-columns:1fr 2fr;gap:18px}
 .plan .price b{font-size:34px;line-height:1.1;letter-spacing:-.02em;color:var(--ink);margin-right:4px}
 .all{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}.all h4{margin:0 0 6px;font-size:17px}
@@ -97,7 +101,7 @@ main a,.owner a{text-underline-offset:3px}
 section{scroll-margin-top:62px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.pair{max-width:400px}.faces{grid-template-columns:1fr 1fr}.maps,.start{grid-template-columns:1fr}.start{gap:22px}.maps{gap:36px}}
 @media(max-width:760px){.hero{padding:28px 0 12px}section{padding:52px 0}.plans,.boardbox,.all{grid-template-columns:1fr}.boardbox{padding:30px 24px;border-radius:26px}.plan{padding:24px}}
-@media(max-width:520px){.faces{grid-template-columns:1fr}.cta .btn{width:100%}}
+@media(max-width:520px){.faces{grid-template-columns:1fr}.bikes li{grid-template-columns:1fr}.bikes small{grid-column:1}.cta .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 </style></head><body>
 
@@ -108,11 +112,12 @@ section{scroll-margin-top:62px}
 
 <header class="hero" id="top"><div class="wrap">
 <div class="text">
-<span class="tag">Android app · Himalayan 450</span>
+<span class="tag">Android app · Round Tripper Dash</span>
 <h1>Smooth roads.<br>He'll still complain.</h1>
-<p class="lead">Pebble is the grumpy rock who lives on your Tripper dash. All he needs is your Android phone.</p>
+<p class="lead">Pebble is the grumpy rock who lives on your bike's round Tripper Dash. All he needs is your Android phone.</p>
 <p class="status"><i></i>Coming to Google Play. Not out yet.</p>
 <div class="cta"><a class="btn" href="#does">See what he does</a><a class="btn ghost" href="board/">On iPhone? Get the board</a></div>
+<p class="owner">Himalayan 450, Guerrilla 450, Bear 650, Himalayan 750. <a href="#bikes">Check your bike</a></p>
 <p class="owner">Have a Pebble board already? <a href="setup/">Set it up</a> or <a href="update/">update it</a>.</p>
 </div>
 <div class="pair" aria-hidden="true">
@@ -164,6 +169,18 @@ section{scroll-margin-top:62px}
 <p class="credit">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Overture Maps Foundation</p>
 </div></section>
 
+<section id="bikes"><div class="wrap">
+<h2>If the dash is round, he wants in.</h2>
+<p class="sub">Pebble is made for Royal Enfield's 4-inch round Tripper Dash, the one that shows a full map. These bikes have it.</p>
+<ul class="bikes">
+<li><b>Himalayan 450</b><span class="yes">Tested on the road</span></li>
+<li><b>Guerrilla 450</b><span>Same dash, not tested yet</span><small>Not the older Analogue version.</small></li>
+<li><b>Bear 650</b><span>Same dash, not tested yet</span></li>
+<li><b>Himalayan 750</b><span>Same dash, not tested yet</span></li>
+</ul>
+<p class="credit">The small Tripper pod that only shows arrows can't show him.</p>
+</div></section>
+
 <section id="start"><div class="wrap">
 <h2>No board. No wires.</h2>
 <p class="sub">Your phone draws Pebble and sends him over the bike's own Wi-Fi.</p>
@@ -190,7 +207,7 @@ section{scroll-margin-top:62px}
 
 <section id="board"><div class="wrap"><div class="boardbox">
 <div><h2>Rather have him live on the bike?</h2>
-<p>The Pebble board is optional. It stays plugged into your bike's USB-C and starts by itself with the key. It works with iPhone and Android, and you can get one now.</p>
+<p>The Pebble board is optional, and made for the Himalayan 450. It stays plugged into the bike's USB-C and starts by itself with the key. It works with iPhone and Android, and you can get one now.</p>
 <p class="own">Have one already? <a href="setup/">Setup</a>, <a href="update/">updates</a> and <a href="tricks/">his tricks</a>.</p></div>
 <a class="btn" href="board/">See the board</a>
 </div></div></section>
@@ -199,7 +216,7 @@ section{scroll-margin-top:62px}
 <h2>Things people ask</h2>
 <details><summary>When can I get the app?</summary><p>There's no date yet. He's riding on a test phone now, and then he has to get through Google Play's own tests.</p></details>
 <details><summary>Which phones does it work on?</summary><p>Android 10 or newer. There is no iPhone app. On iPhone, <a href="board/">the board</a> does the job.</p></details>
-<details><summary>Which bikes?</summary><p>The Himalayan 450 with the round Tripper dash.</p></details>
+<details><summary>Which bikes?</summary><p>Bikes with the round Tripper Dash: the Himalayan 450, Guerrilla 450, Bear 650 and Himalayan 750. So far he has only ridden on a Himalayan 450. The others have the same dash, so his face should show up, but they may report things like petrol or engine heat differently. The free part lets you see him on your dash before you pay.</p></details>
 <details><summary>App or board?</summary><p>The app needs nothing on the bike, but you start him with a tap. The board costs more and stays on the bike, and he shows up by himself every time you turn the key.</p></details>
 <details><summary>Does he read my messages?</summary><p>No, never. Calls, songs and your calendar only go to your dash, and only if you allow it. The <a href="privacy/">privacy policy</a> has the details.</p></details>
 </div></section>
