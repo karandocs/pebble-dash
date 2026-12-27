@@ -103,7 +103,7 @@ h2{scroll-margin-top:76px}
 <li><h3>Download the file</h3><p>Use the button above, while you have internet. On iPhone it lands in the Files app. Don't unzip it.</p></li>
 <li><h3>Hold BOOT for 5 seconds</h3><p>Do it with the board plugged into the bike and running. Then join <span class="chip">Pebble-Setup</span> in your phone's Wi-Fi settings, with the password from WhatsApp.</p></li>
 <li><h3>Open his page</h3><p>Open <a class="chip" href="http://192.168.4.1">http://192.168.4.1</a> in Safari or Chrome. The page that pops up by itself sometimes can't pick files.</p></li>
-<li><h3>Load it</h3><p>Tap <b>Update Pebble</b>. It shows the version you have. Pick the file, tap <b>Load update</b> and keep the page open until it says “Done.” He restarts by himself.</p></li>
+<li><h3>Load it</h3><p>Tap <b>Update Dashrock</b> (<b>Update Pebble</b> on older boards). It shows the version you have. Pick the file, tap <b>Load update</b> and keep the page open until it says “Done.” He restarts by himself.</p></li>
 </ol>
 
 <h2>Good to know</h2>
@@ -121,7 +121,7 @@ if(r.status==404){$('what').textContent='Version 1.0 is the latest';$('more').te
 if(!r.ok)throw 0;
 const v=await r.json(),n=String(v.version);
 $('what').textContent='Latest: version '+n;
-$('more').textContent='Already on '+n+'? Then you don\'t need it. His setup page shows your version under Update Pebble.';
+$('more').textContent='Already on '+n+'? Then you don\'t need it. His setup page shows your version under Update Dashrock, or Update Pebble on older boards.';
 const a=$('get');a.href='../versions/pebble-'+encodeURIComponent(n)+'.bin';a.download='pebble-'+n+'.bin';a.textContent='Download version '+n;a.hidden=false;
 const num=x=>x.split('.').reduce((t,y)=>t*1000+ +y,0),out=[...document.querySelectorAll('.news')].filter(d=>!(d.hidden=num(d.dataset.v)>num(n)));
 $('news').hidden=!out.length;
