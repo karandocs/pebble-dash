@@ -1,9 +1,140 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pebble's tricks</title>
-<meta name="description" content="What Pebble does on your Himalayan 450 dash, and which buttons to press: light and dark, seeing your trips, and what he reacts to."><meta property="og:title" content="Pebble's tricks"><meta property="og:description" content="What he does on your dash, and which buttons to press.">
-<link rel="canonical" href="https://karandocs.github.io/dashrock/tricks/">
-<!-- The site moved to /dashrock/. Links shared before keep working through this page. -->
-<script>location.replace('/dashrock/tricks/'+location.search+location.hash)</script>
-<noscript><meta http-equiv="refresh" content="0;url=https://karandocs.github.io/dashrock/tricks/"></noscript>
-<style>body{font:18px/1.5 system-ui,sans-serif;margin:20vh auto;max-width:26em;padding:0 20px;text-align:center;color:#16201d;background:#e8eae7}a{color:inherit}</style>
-</head><body><p>Pebble moved. <a href="https://karandocs.github.io/dashrock/tricks/">Take me to him</a></p></body></html>
+<meta name="description" content="What Pebble does on your Himalayan 450 dash, and which buttons to press: light and dark, seeing your trips, and what he reacts to.">
+<meta property="og:title" content="Pebble's tricks"><meta property="og:description" content="What he does on your dash, and which buttons to press.">
+<meta name="theme-color" content="#9aa39b" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#202325" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#e9ebe8;--stone:#9aa39b;--ink:#16201d;--ink2:#3c4642;--card:#fff;--line:#d5d9d4}
+@media(prefers-color-scheme:dark){:root{--bg:#121416;--stone:#202325;--ink:#e3e4e1;--ink2:#a9aeab;--card:#1b1e20;--line:#2c3133}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+main,footer{max-width:860px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+header{background:var(--stone);padding:36px 20px 40px;text-align:center}
+h1{font-size:clamp(36px,8vw,52px);line-height:1.05;letter-spacing:-.03em;font-weight:850;margin:0 0 10px;text-wrap:balance}
+header p{margin:0 auto;font-size:18px;max-width:28em}
+h2{font-size:clamp(26px,6vw,34px);letter-spacing:-.025em;line-height:1.12;margin:60px 0 10px;font-weight:850;text-wrap:balance}
+h3{font-size:21px;letter-spacing:-.01em;line-height:1.25;margin:0 0 8px}
+p{margin:0 0 12px}.soft{color:var(--ink2);max-width:38em}
+img{display:block;width:100%;height:auto}
+.try{display:grid;grid-template-columns:300px 1fr;gap:28px 36px;align-items:center;margin-top:22px}
+.dash{position:relative;width:100%;max-width:300px;aspect-ratio:1;margin:0 auto;border-radius:50%;overflow:hidden;background:#0d0f10;border:9px solid #0d0f10;box-shadow:0 0 0 3px #2b3034}
+.dash img{position:absolute;inset:0 0 auto 0}
+.dash span{position:absolute;left:0;right:0;top:70%;text-align:center;color:#a9aeab;font-size:14px}
+.pads{display:flex;gap:10px;margin:0 0 14px}
+.pads button{font:inherit;font-weight:750;color:var(--bg);background:var(--ink);border:0;border-radius:999px;min-height:48px;padding:0 20px;cursor:pointer}
+.how{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:16px}
+.how ol{margin:0 0 12px;padding-left:22px}.how li{margin-bottom:6px}.how>:last-child{margin-bottom:0}
+.note{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:16px 18px;margin-top:16px}.note p:last-child{margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.three{grid-template-columns:repeat(3,1fr)}
+.grid figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.grid figcaption{padding:16px 18px 18px}.grid p{margin:0;color:var(--ink2);font-size:16px}
+.tease{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.tease div{position:relative;border-radius:18px;overflow:hidden}
+.tease b{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:clamp(40px,9vw,64px);font-weight:850;line-height:1;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+ul{margin:0 0 12px;padding-left:20px}ul li{margin-bottom:6px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--ink);color:var(--bg)}
+.btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+footer{margin-top:60px;padding-top:22px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}footer p{margin:0 0 4px}
+@media(max-width:640px){.try,.grid,.three{grid-template-columns:1fr}.tease{grid-template-columns:1fr 1fr}.pads{justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{position:sticky;top:0;z-index:5;backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);background:var(--bg);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+nav>div{max-width:1040px;margin:0 auto;padding:0 20px;min-height:60px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:800;letter-spacing:-.01em;text-decoration:none;font-size:19px}.brand svg{width:30px;height:30px}
+.links{display:flex;gap:4px}.links a{display:flex;align-items:center;min-height:44px;padding:0 9px;font-weight:700;font-size:16px;text-decoration:none}
+.links a:hover,.links [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+h2{scroll-margin-top:76px}
+@media(max-width:400px){nav>div{padding:0 14px;column-gap:6px}.brand{gap:8px}.links{gap:0}.links a{padding:0 7px}}
+@media(max-width:360px){nav>div{padding:0 10px;column-gap:0}.brand{font-size:17px;gap:6px}.brand svg{width:26px;height:26px}.links a{padding:0 4px;font-size:14px}}
+</style></head><body>
+<nav aria-label="Main"><div>
+<a class="brand" href="../" aria-label="Pebble, home page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--stone)"/><circle cx="13" cy="20" r="5" fill="#fff"/><circle cx="27" cy="20" r="5" fill="#fff"/><circle cx="13" cy="21" r="2.4" fill="#16201d"/><circle cx="27" cy="21" r="2.4" fill="#16201d"/><path d="M8 13l9 3M32 13l-9 3M15 30q5-3 10 0" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>Pebble</a>
+<div class="links"><a href="../board/">Board</a><a href="../tricks/" aria-current="page">Tricks</a><a href="../setup/">Setup</a><a href="../update/">Update</a></div>
+</div></nav>
+
+<header>
+<h1>Pebble's tricks</h1>
+<p>What he does on your Himalayan 450's dash, and which buttons to press.</p>
+</header>
+
+<main>
+<h2>See your trips</h2>
+<p class="soft">Pebble uses the same space as the map. To look at the bike's own screens, leave him first. Do this while you're stopped.</p>
+<div class="how"><ol>
+<li>Press the <b>Home</b> button on the left switch cube. It takes you back to the bike's own screen.</li>
+<li>Push the joystick <b>left</b> for Trip 1, Trip 2 and fuel range.</li>
+<li>From Trip 1, push it <b>right</b> to return to the home screen.</li></ol>
+<p><b>To reset a trip:</b> push the joystick up, then pick Trip preference › Reset trip.</p>
+<p><b>To get Pebble back:</b> turn the key off and on. He returns by himself in about a minute.</p></div>
+
+<h2>Switch light and dark</h2>
+<div class="try">
+<div class="dash"><img id="face" src="img/light.webp" width="526" height="300" alt="Pebble in light grey, saying: Plain old me."><span>The bike's own part</span></div>
+<div>
+<div class="pads"><button type="button" id="left">◀ Left</button><button type="button" id="right">Right ▶</button></div>
+<p><b>By hand:</b> push the joystick left or right. He changes colour and tells you about it. Try it here.</p>
+<p><b>By himself:</b> with your iPhone paired, he's light from 6 am and dark from 6 pm. If you change him by hand, he goes back to the clock at the next 6 o'clock or the next start.</p>
+<p>Without an iPhone, he keeps the colour you picked.</p>
+</div></div>
+<div class="note"><p><b>He ignores the joystick?</b></p><p>The dash often keeps the joystick for its own menus. It passes your presses on to Pebble while its music controls are open.</p></div>
+<p class="soft" style="margin-top:16px">The dash has its own light and dark setting: joystick up, then Appearance › Background. That one changes the bike's screens, not Pebble.</p>
+
+<h2>Annoy him</h2>
+<p class="soft">This also uses the joystick, so the same rule applies.</p>
+<div class="grid three">
+<figure><img src="img/poke1.webp" width="526" height="300" loading="lazy" alt="Pebble frowning, saying: What?"><figcaption><h3>Press the joystick in</h3><p>That's a poke. He doesn't like it.</p></figcaption></figure>
+<figure><img src="img/poke4.webp" width="526" height="300" loading="lazy" alt="Pebble with red eyes, saying: THAT'S IT."><figcaption><h3>Do it four times</h3><p>You were warned.</p></figcaption></figure>
+<figure><img src="img/no.webp" width="526" height="300" loading="lazy" alt="Pebble looking away, saying: Not today."><figcaption><h3>Push it down</h3><p>He says no. To what? To everything.</p></figcaption></figure>
+</div>
+
+<h2>What he reacts to</h2>
+<p class="soft">You don't press anything for these. They come from what your bike really tells him.</p>
+<div class="grid">
+<figure><img src="img/cold.webp" width="526" height="300" loading="lazy" alt="Pebble in mild blue next to a thermometer, saying: Cold oil. Go gentle."><figcaption><h3>Cold engine</h3><p>He turns blue, brings a thermometer and tells you not to rev. He thaws once the engine is properly warm, at about 75&nbsp;°C.</p></figcaption></figure>
+<figure><img src="img/hot.webp" width="526" height="300" loading="lazy" alt="Pebble in mild red next to a red chilli, saying: I'm cooking here."><figcaption><h3>Hot engine</h3><p>From about 103&nbsp;°C he turns red and a chilli shows up. If it gets hotter still, he asks you to ease off.</p></figcaption></figure>
+<figure><img src="img/petrol.webp" width="526" height="300" loading="lazy" alt="Pebble annoyed next to a red petrol pump, saying: The pump misses you."><figcaption><h3>Low petrol</h3><p>When the fuel light comes on, he brings a pump and reminds you until you fill up. The number on it is the range your bike reports.</p></figcaption></figure>
+<figure><img src="img/brake.webp" width="526" height="300" loading="lazy" alt="Pebble with wide eyes and gritted teeth, saying: Oof. Easy."><figcaption><h3>Stopping and setting off</h3><p>He feels every stop. Wait too long and he asks why you're still there.</p></figcaption></figure>
+<figure><img src="img/traffic.webp" width="526" height="300" loading="lazy" alt="Pebble crying, saying: I could walk."><figcaption><h3>Traffic</h3><p>Five stops in five minutes and he rolls his eyes. Nine, and he cries.</p></figcaption></figure>
+<figure><img src="img/stall.webp" width="526" height="300" loading="lazy" alt="Pebble with a thumb down, saying: Clutch. Slowly. Clutch."><figcaption><h3>Stalling</h3><p>Restart quickly after a stall and he'll mention it. He also keeps count.</p></figcaption></figure>
+<figure><img src="img/weak.webp" width="526" height="300" loading="lazy" alt="Pebble looking drained, saying: Key's on. So weak."><figcaption><h3>Weak battery</h3><p>He complains if the key is on and the battery runs low. He also warns you if it isn't charging while you ride.</p></figcaption></figure>
+<figure><img src="img/grade.webp" width="526" height="300" loading="lazy" alt="Pebble smirking with a thumb up, saying: Grade: B. Show-off."><figcaption><h3>Ride report</h3><p>Minutes, stops, peak engine temperature and a grade. It comes after you stop the engine, or at your next start.</p></figcaption></figure>
+<figure><img src="img/sleep.webp" width="526" height="300" loading="lazy" alt="Pebble asleep in dark colours, saying: Wake me later."><figcaption><h3>Sleep</h3><p>Leave the key on with the engine off and he dozes off after 45 seconds. He snores. One eye still checks on you.</p></figcaption></figure>
+</div>
+
+<h2>With your iPhone</h2>
+<p class="soft">These need an iPhone paired with him. <a href="../setup/">The setup page shows how</a>. Everything above works without one, except changing colour by the clock.</p>
+<div class="grid three">
+<figure><img src="img/call.webp" width="526" height="300" loading="lazy" alt="Pebble annoyed next to an old telephone handset on its cord, saying: Mom is calling."><figcaption><h3>Calls</h3><p>He tells you who is calling.</p></figcaption></figure>
+<figure><img src="img/song.webp" width="526" height="300" loading="lazy" alt="Pebble annoyed, with two rock hands, saying: Turn it down."><figcaption><h3>Music</h3><p>He shows the song title, then judges it.</p></figcaption></figure>
+<figure><img src="img/remind.webp" width="526" height="300" loading="lazy" alt="Pebble pointing at you, saying: You forgot. Admit it."><figcaption><h3>Calendar and reminders</h3><p>He shows alerts from Apple Calendar and Reminders, Google Calendar and Google Tasks. He never shows your messages.</p></figcaption></figure>
+</div>
+<ul style="margin-top:20px">
+<li><b>Phone battery:</b> he nags at 20, 10 and 5 percent.</li>
+<li><b>Every hour:</b> he tells you the time, and what he thinks of it. Between 11 pm and 4 am he sends you home.</li>
+<li><b>Time apart:</b> stay away for a week and he'll have counted the days.</li></ul>
+
+<h2>And much more</h2>
+<p class="soft">This isn't everything. He has over a hundred things to say, faces you'll rarely catch, and a few surprises he saves for the right moment. We won't spoil them. You'll meet the rest of him while riding.</p>
+<div class="tease">
+<div><img src="img/tease1.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+<div><img src="img/tease2.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+<div><img src="img/tease3.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+<div><img src="img/tease4.webp" width="526" height="300" loading="lazy" alt="Pebble looking sideways and pointing at you, saying: I see everything."></div>
+<div><img src="img/tease5.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+<div><img src="img/tease6.webp" width="526" height="300" loading="lazy" alt="A blurred face, still a secret"><b aria-hidden="true">?</b></div>
+</div>
+
+<h2>Next</h2>
+<div class="go"><a class="btn" href="../board/#get-pebble">Get a board</a><a class="btn ghost" href="../setup/">Set him up</a><a class="btn ghost" href="../update/">Check for updates</a></div>
+</main>
+
+<footer><p>Pebble. Grumpy since 2026.</p><p>© 2026 karandocs. All rights reserved.</p><p>Not made by or connected to Royal Enfield.</p></footer>
+<script>
+let dark=false;const f=document.getElementById('face');new Image().src='img/dark.webp';
+function flip(){dark=!dark;f.src=dark?'img/dark.webp':'img/light.webp';f.alt=dark?'Pebble in charcoal, saying: Dark me.':'Pebble in light grey, saying: Plain old me.'}
+document.getElementById('left').addEventListener('click',flip);document.getElementById('right').addEventListener('click',flip);
+</script></body></html>
