@@ -31,13 +31,6 @@ h2{scroll-margin-top:76px}
 h1{font-size:clamp(36px,5.2vw,56px);line-height:1.02;letter-spacing:-.035em;margin:0 0 18px;font-weight:850}
 .lead{font-size:20px;color:var(--ink2);margin:0 0 28px;max-width:30em}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
-.dash{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto}
-.dash .ring{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 35%,#3a4044,#15181a 70%);box-shadow:0 30px 80px var(--glow),inset 0 0 0 10px #0d0f10,inset 0 0 0 13px #2b3034}
-.dash .screen{position:absolute;inset:7%;border-radius:50%;overflow:hidden;background:var(--stone);transition:background .6s}
-.dash .screen svg{position:absolute;inset:0;width:100%;height:100%}
-.bubble{position:absolute;left:50%;top:13%;transform:translateX(-50%);font-weight:800;font-size:clamp(14px,3.6vw,19px);white-space:nowrap;color:var(--ink);transition:opacity .35s}
-.dash .band{position:absolute;left:7%;right:7%;bottom:7%;height:21%;border-radius:0 0 50% 50%/0 0 100% 100%;background:#0d0f10;display:flex;align-items:center;justify-content:center;gap:16px;color:#c9a227;font:700 15px ui-monospace,Menlo,monospace;letter-spacing:.04em}
-.dash .band i{font-style:normal;color:#cfd2cf}
 section{padding:60px 0;scroll-margin-top:50px}
 
 h2{font-size:clamp(30px,4.4vw,44px);letter-spacing:-.03em;line-height:1.08;margin:0 0 14px;font-weight:850}
@@ -56,20 +49,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 .post,.play .pre{display:none!important}.play .post{display:block!important}.play a.post{display:inline-flex!important}
 main a{text-underline-offset:3px}
 .pair{position:relative;max-width:520px;width:100%;margin:0 auto;padding-bottom:9%}
-.pair .dash{margin:0 0 0 auto;max-width:none;width:84%}
-#screen svg{transform:translateY(-9%) scale(.8)}#screen .bubble{top:11%}
+.pair .round{margin:0 0 0 auto;max-width:none;width:84%}
 .phone{position:absolute;left:0;bottom:0;container-type:inline-size;width:33%;border-radius:22px;background:#c1d0d6;border:5px solid #0d0f10;box-shadow:0 0 0 1px #3a4044,0 24px 60px rgba(0,0,0,.3);overflow:hidden}
 .phone .name{display:block;font-weight:800;font-size:9cqw;line-height:1;padding:7cqw 6cqw 4cqw;color:var(--ink)}
 .phone img{display:block;width:100%;height:auto}
 @media(prefers-color-scheme:dark){.phone{background:#0d1218}}
 .live{position:absolute;inset:0;background:#0d0f10}
 .live img,.live video{position:absolute;left:0;top:0;width:100%;height:auto}.live video{opacity:0}.live video.on{opacity:1}.live{pointer-events:none}
-.pair .dash .band{height:36.5%;border-radius:0 0 50% 50%/0 0 100% 100%;display:block;left:7%;right:7%}
 section{padding:84px 0}.two figcaption{text-wrap:balance}.sub{font-size:20px;margin-bottom:44px}
 .map{background:var(--card);border-block:1px solid var(--line)}
-.round{position:relative;aspect-ratio:1;width:100%;max-width:440px;margin:0 auto;border-radius:50%;overflow:hidden;background:#0d0f10;border:10px solid #0d0f10;box-shadow:0 0 0 3px #2b3034}
+.round{container-type:inline-size;position:relative;aspect-ratio:1;width:100%;max-width:440px;margin:0 auto;border-radius:50%;overflow:hidden;background:#0d0f10;border:10px solid #0d0f10;box-shadow:0 0 0 3px #2b3034}
 .round img{position:absolute;inset:0 0 auto;width:100%;height:auto}
-.round span{text-align:center;position:absolute;left:0;right:0;top:70%;color:#a9aeab;font-size:15px}
+.bike{position:absolute;left:0;right:0;top:57%;bottom:0;margin:0;padding-bottom:9%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#a9aeab;font-size:15px;font-weight:600;line-height:1.2}.bike b{color:#eceae4;font-size:clamp(46px,13cqw,60px);line-height:1;letter-spacing:-.03em;font-weight:800;font-variant-numeric:tabular-nums}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:36px 64px;align-items:center}.duo .sub{margin:0}
 .faces{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.faces figure{margin:0;border-radius:24px;overflow:hidden}.faces img{display:block;width:100%;height:auto}
 #bikers .tag{border-style:dashed;border-color:var(--ink2);background:none}
@@ -134,25 +125,7 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <div class="cta"><a class="btn" id="herobtn" data-get href="https://docs.google.com/forms/d/e/1FAIpQLSd_J-Nn93pq3hPBLeGiuX1NiILxr9BnxHOkeqbZI2xwCKWLog/viewform" target="_blank" rel="noopener">Get early access</a><p class="soon pre"><i></i>Coming to Google Play</p></div>
 </div>
 <div class="pair" aria-hidden="true">
-<div class="dash" aria-hidden="true">
-<div class="ring"></div>
-<div class="screen" id="screen">
-<svg viewBox="0 0 400 400"><g fill="none" stroke="var(--ink)" stroke-linecap="round" transform="translate(0 -34)">
-<g id="drift" style="transition:transform 1.2s ease">
-<path d="M66 214a150 150 0 0 1 40-108" stroke="var(--eye)" stroke-opacity=".45" stroke-width="10"/>
-<g id="eyes">
-<circle cx="140" cy="200" r="44" fill="var(--eye)" stroke="none"/><circle cx="260" cy="200" r="44" fill="var(--eye)" stroke="none"/>
-<g id="pupils" style="transition:transform .45s cubic-bezier(.3,1.4,.5,1)"><circle cx="140" cy="206" r="19" fill="#16201d" stroke="none"/><circle cx="260" cy="206" r="19" fill="#16201d" stroke="none"/>
-<circle cx="146" cy="199" r="5.5" fill="#fff" stroke="none"/><circle cx="266" cy="199" r="5.5" fill="#fff" stroke="none"/></g>
-<g id="lids" style="transition:transform .09s"><rect x="90" y="150" width="100" height="0" fill="var(--stone)" stroke="none" id="lidL"/><rect x="210" y="150" width="100" height="0" fill="var(--stone)" stroke="none" id="lidR"/></g>
-</g>
-<path id="brows" stroke-width="16" d="M92 140 172 166M308 140 228 166" style="transition:d .35s"/>
-<path id="mouth" stroke-width="12" d="M168 292Q200 266 232 292" style="transition:d .35s"/>
-</g></g></svg>
-<div class="bubble" id="bubble">Oh. You again.</div>
-</div>
-<div class="band"></div>
-</div>
+<div class="round"><div class="live"><picture><source srcset="img/face-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/face-light.webp" width="526" height="300" alt=""></picture><video data-film="img/face-" width="526" height="300" muted playsinline preload="none"></video></div><p class="bike" aria-hidden="true"><b>54</b>km/h</p></div>
 <div class="phone"><span class="name">Dashrock</span><picture><source srcset="img/app-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/app-light.webp" width="480" height="860" alt=""></picture></div>
 </div>
 </div></header>
@@ -161,11 +134,11 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <section class="map" id="does"><div class="wrap duo" id="map">
 <div><h2>Follow your dash, not your phone.</h2>
 <p class="sub">Turn by turn, anywhere in India.</p></div>
-<div class="round"><div class="live" id="live"><picture><source srcset="img/map-ride-dark.webp" media="(prefers-color-scheme:dark)"><img loading="lazy" src="img/map-ride-light.webp" width="526" height="300" alt="A map on the round dash with a blue route, the next turn, and the rock watching from the corner"></picture><video id="film" width="526" height="300" muted playsinline preload="none"></video></div><span>Your bike's own part</span></div>
+<div class="round"><div class="live"><picture><source srcset="img/map-ride-dark.webp" media="(prefers-color-scheme:dark)"><img loading="lazy" src="img/map-ride-light.webp" width="526" height="300" alt="A map on the round dash with a blue route, the next turn, and the rock watching from the corner"></picture><video data-film="img/map-" data-wait="2500" width="526" height="300" muted playsinline preload="none"></video></div><p class="bike" aria-hidden="true"><b>38</b>km/h</p></div>
 </div></section>
 
 <section id="phone"><div class="wrap duo flip">
-<div class="round"><img src="tricks/img/call.webp" width="526" height="300" loading="lazy" alt="The rock annoyed next to an old telephone handset, saying: Mom is calling."><span>Your bike's own part</span></div>
+<div class="round"><img src="tricks/img/call.webp" width="526" height="300" loading="lazy" alt="The rock annoyed next to an old telephone handset, saying: Mom is calling."><p class="bike" aria-hidden="true"><b>47</b>km/h</p></div>
 <div><h2>Your phone stays in your pocket.</h2>
 <p class="sub">Calls, songs and calendar, right on the dash.</p></div>
 </div></section>
@@ -184,7 +157,7 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <h2>Ride solo. Or don't.</h2>
 <p class="sub">See bikers around you. You choose when they see you.</p>
 <div class="two">
-<figure><div class="round"><picture><source srcset="img/bikers-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/bikers-light.webp" width="526" height="300" loading="lazy" alt="A map with two bikers nearby, one in a purple helmet with flames and one in a teal helmet with mountains, the message: Ride together?, and the rock in the corner"></picture><span>Your bike's own part</span></div><figcaption><h3>Bikers nearby</h3>Say hi right from the dash.</figcaption></figure>
+<figure><div class="round"><picture><source srcset="img/bikers-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/bikers-light.webp" width="526" height="300" loading="lazy" alt="A map with two bikers nearby, one in a purple helmet with flames and one in a teal helmet with mountains, the message: Ride together?, and the rock in the corner"></picture><p class="bike" aria-hidden="true"><b>36</b>km/h</p></div><figcaption><h3>Bikers nearby</h3>Say hi right from the dash.</figcaption></figure>
 <figure id="open"><div class="screenshot"><picture><source srcset="img/open-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/open-light.webp" width="720" height="1280" loading="lazy" alt="A phone map around Chennai with six bikers' helmets. One near Tambaram is picked: short ride, about 18 km from you, with a button to send: Ride together?"></picture></div><figcaption><h3>Open to ride</h3>Find riders up to 50&nbsp;km away. Any bike.</figcaption></figure>
 </div>
 </div></section>
@@ -255,31 +228,14 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 // LAUNCH DAY: put the app's Google Play address between the quotes. Every button then leads there and the "not out yet" lines go
 const PLAY='';
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-// the rock lives
-const moods={grumpy:['M92 140 172 166M308 140 228 166','M168 292Q200 266 232 292'],sus:['M92 150 172 154M308 124 228 150','M176 284 224 284'],
-smug:['M92 132 172 150M308 146 228 158','M170 282Q206 300 236 274'],happy:['M92 136 172 140M308 136 228 140','M164 272Q200 310 236 272'],
-annoyed:['M92 128 172 170M308 128 228 170','M164 286 178 278 192 286 206 278 220 286 234 278'],shock:['M92 120 172 126M308 120 228 126','M188 286a12 12 0 1 0 24 0a12 12 0 1 0-24 0']};
-const lines=[['Oh. You again.','grumpy'],['Nice road. Too nice.','smug'],['Just your phone? Fine.','sus'],['I was perfect already.','smug'],['Fine. I like you a bit.','happy'],
-['Who touched my dash?','annoyed'],['Phone in your pocket. Now.','sus'],['Wait. Who are you?','shock'],['Mind the potholes.','grumpy']];
-function mood(m){$('brows').setAttribute('d',moods[m][0]);$('mouth').setAttribute('d',moods[m][1])}
-function blink(){for(const l of['lidL','lidR']){$(l).setAttribute('height',100);}setTimeout(()=>{for(const l of['lidL','lidR'])$(l).setAttribute('height',0)},120)}
-function look(x,y){$('pupils').style.transform=`translate(${x}px,${y}px)`}
-if(!calm){
-// the map film plays while it is on the screen, waits at the end and starts again
-const film=$('film'),dark=matchMedia('(prefers-color-scheme: dark)');let near=0,wait;
-const pick=()=>{film.classList.remove('on');film.src=`img/map-${dark.matches?'dark':'light'}.mp4`;play()},play=()=>{if(near)film.play().catch(()=>{});else film.pause()};
-film.addEventListener('playing',()=>film.classList.add('on'));
-film.addEventListener('ended',()=>{clearTimeout(wait);wait=setTimeout(()=>{film.currentTime=0;play()},2500)});
-dark.addEventListener('change',pick);
-new IntersectionObserver(([e])=>{near=e.isIntersecting;if(near&&!film.src)pick();else play()},{threshold:.3}).observe($('live'));
-let i=0;setInterval(()=>{i=(i+1)%lines.length;const b=$('bubble');b.style.opacity=0;setTimeout(()=>{b.textContent=lines[i][0];mood(lines[i][1]);b.style.opacity=1;if(lines[i][1]=='shock'){$('screen').style.background='var(--stone2)';setTimeout(()=>$('screen').style.background='',600)}},350)},3600);
-(function loop(){blink();if(Math.random()<.3)setTimeout(blink,260);setTimeout(loop,2200+Math.random()*2600)})();
-setInterval(()=>{if(!follow){const p=[[0,0],[-16,4],[16,4],[0,-12],[-12,-8],[14,-6]][Math.floor(Math.random()*6)];look(...p)}},1700);
-let follow=0;addEventListener('pointermove',e=>{const r=$('screen').getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,k=Math.min(1,d/400);
-look(dx/d*18*k,dy/d*13*k);follow=1;clearTimeout(window._f);window._f=setTimeout(()=>follow=0,1500)});
-$('screen').addEventListener('click',()=>{mood('annoyed');$('bubble').textContent='Don\'t poke me.';blink()});
-let t=0;setInterval(()=>{t+=.04;$('drift').style.transform=`translateY(${Math.sin(t)*4}px)`},60);
-}
+// the films, drawn by the app's own code: each plays while it is on the screen
+const dark=matchMedia('(prefers-color-scheme: dark)');
+if(!calm)document.querySelectorAll('video[data-film]').forEach(v=>{let near=0,wait;const play=()=>near?v.play().catch(()=>{}):v.pause(),
+load=()=>{v.classList.remove('on');v.src=v.dataset.film+(dark.matches?'dark':'light')+'.mp4';play()};
+v.addEventListener('playing',()=>v.classList.add('on'));
+v.addEventListener('ended',()=>{clearTimeout(wait);wait=setTimeout(()=>{v.currentTime=0;play()},+v.dataset.wait||0)});
+dark.addEventListener('change',()=>v.src&&load());
+new IntersectionObserver(([e])=>{near=e.isIntersecting;near&&!v.src?load():play()},{threshold:.2}).observe(v.parentNode)});
 if(PLAY){document.documentElement.classList.add('play');document.querySelectorAll('[data-get]').forEach(a=>{a.href=PLAY;if(!a.dataset.get)a.textContent='Get it on Google Play'})}
 // the button at the bottom: away while the same button, the helmet picker or the end of the page is on the screen
 const seen=new Set(),bar=new IntersectionObserver(es=>{es.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('get').classList.toggle('out',seen.size>0)});
