@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Pebble · A grumpy rock for your Tripper Dash</title>
-<meta name="description" content="Pebble is a grumpy rock for the round Tripper Dash. Tested on the Himalayan 450, not yet on the Guerrilla 450 and Bear 650. The Android app, Dashrock, is coming, and it needs just your phone.">
-<meta property="og:title" content="Pebble"><meta property="og:description" content="A grumpy rock on your bike's round Tripper Dash. All he needs is your Android phone and the Dashrock app. Coming to Google Play.">
+<title>Dashrock · A map and a grumpy rock on your Tripper Dash</title>
+<meta name="description" content="Dashrock puts a real map on your bike's round Tripper Dash, with Pebble the grumpy rock in the corner. It needs just your Android phone. Tested on the Himalayan 450, not yet on the Guerrilla 450 and Bear 650.">
+<meta property="og:title" content="Dashrock"><meta property="og:description" content="A real map on your bike's round dash, with a grumpy rock in the corner. All it needs is your Android phone. Coming to Google Play.">
 <meta name="theme-color" content="#e9ebe8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
 <script>/* the board had this page before: old links to it still arrive */
 if(['#get-pebble','#how','#update'].includes(location.hash))location.replace('board/'+location.hash)</script>
@@ -39,7 +39,7 @@ h1{font-size:clamp(36px,5.2vw,56px);line-height:1.02;letter-spacing:-.035em;marg
 .bubble{position:absolute;left:50%;top:13%;transform:translateX(-50%);font-weight:800;font-size:clamp(14px,3.6vw,19px);white-space:nowrap;color:var(--ink);transition:opacity .35s}
 .dash .band{position:absolute;left:7%;right:7%;bottom:7%;height:21%;border-radius:0 0 50% 50%/0 0 100% 100%;background:#0d0f10;display:flex;align-items:center;justify-content:center;gap:16px;color:#c9a227;font:700 15px ui-monospace,Menlo,monospace;letter-spacing:.04em}
 .dash .band i{font-style:normal;color:#cfd2cf}
-section{padding:72px 0;scroll-margin-top:50px}
+section{padding:60px 0;scroll-margin-top:50px}
 .eyebrow{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin:0 0 10px}
 h2{font-size:clamp(30px,4.4vw,44px);letter-spacing:-.03em;line-height:1.08;margin:0 0 14px;font-weight:850}
 .sub{color:var(--ink2);font-size:18px;margin:0 0 36px;max-width:34em}
@@ -60,13 +60,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 .owner{margin:14px 0 0;font-size:15.5px;color:var(--ink2)}
 main a,.owner a{text-underline-offset:3px}
 .pair{position:relative;max-width:520px;width:100%;margin:0 auto;padding-bottom:9%}
-.pair .dash{margin:0;max-width:none;width:82%}
-.phone{position:absolute;right:0;bottom:0;container-type:inline-size;width:32%;aspect-ratio:9/17.6;border-radius:22px;background:var(--bg);border:5px solid #0d0f10;box-shadow:0 0 0 1px #3a4044,0 24px 60px rgba(0,0,0,.3);padding:3% 2%;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden}
-.phone .name{align-self:flex-start;font-weight:850;font-size:10cqw;margin:0 0 4cqw 3cqw}
-.phone svg{width:86%;height:auto;display:block}
-.phone b{font-size:10cqw;line-height:1.2;margin-top:8cqw;letter-spacing:-.01em}
-.phone small{font-size:7.4cqw;color:var(--ink2);margin-top:3px}
-.phone u{margin-top:auto;width:100%;text-decoration:none;font-weight:700;font-size:8.5cqw;border:1.5px solid var(--ink);border-radius:999px;padding:4cqw 0}
+.pair .dash{margin:0 0 0 auto;max-width:none;width:84%}
+#screen svg{transform:translateY(-9%) scale(.8)}#screen .bubble{top:11%}
+.phone{position:absolute;left:0;bottom:0;container-type:inline-size;width:33%;border-radius:22px;background:#c1d0d6;border:5px solid #0d0f10;box-shadow:0 0 0 1px #3a4044,0 24px 60px rgba(0,0,0,.3);overflow:hidden}
+.phone .name{display:block;font-weight:800;font-size:9cqw;line-height:1;padding:7cqw 6cqw 4cqw;color:var(--ink)}
+.phone img{display:block;width:100%;height:auto}
+@media(prefers-color-scheme:dark){.phone{background:#0d1218}}
+.live{position:absolute;inset:7%;border-radius:50%;overflow:hidden;background:#0d0f10;transition:opacity .6s}
+.live img,.live video{position:absolute;left:0;top:0;width:100%;height:auto}.live video{opacity:0}.live video.on{opacity:1}.live.off{opacity:0}.live{pointer-events:none}
+.pair .dash .band{height:36.5%;border-radius:0 0 50% 50%/0 0 100% 100%;display:block;left:7%;right:7%}
 .faces{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .faces figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
 .faces img{display:block;width:100%;height:auto}
@@ -77,13 +79,14 @@ main a,.owner a{text-underline-offset:3px}
 .maps figure{margin:0;text-align:center}
 .round{position:relative;aspect-ratio:1;max-width:300px;margin:0 auto 16px;border-radius:50%;overflow:hidden;background:#0d0f10;border:8px solid #0d0f10;box-shadow:0 0 0 3px #2b3034}
 .round img{position:absolute;inset:0 0 auto;width:100%;height:auto}
-.round span{position:absolute;left:0;right:0;top:70%;color:#a9aeab;font-size:14px}
+.round span{text-align:center;position:absolute;left:0;right:0;top:70%;color:#a9aeab;font-size:14px}
 .maps figcaption{color:var(--ink2);font-size:16px;max-width:17em;margin:0 auto}
 .credit{font-size:14px;color:var(--ink2);margin:32px 0 0}
-.start{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.start li{counter-increment:s;color:var(--ink2);border-top:2px solid var(--ink);padding-top:16px}
-.start li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:800;margin-bottom:12px}
-.start b{display:block;color:var(--ink);font-size:20px;line-height:1.25;margin-bottom:4px}
+.big{font-size:20px;max-width:36em;margin:40px 0 0;color:var(--ink2)}.big b{color:var(--ink)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:36px 64px;align-items:center}.duo .round{width:100%;max-width:340px;margin:0 auto}
+.duo .sub{margin-bottom:16px}
+.next{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:44px}.next p{margin:0 0 12px;color:var(--ink2);max-width:32em}
+.next .tag{border-style:dashed;border-color:var(--ink2);background:none}
 .bikes{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .bikes li{display:grid;grid-template-columns:1fr 1fr;gap:2px 20px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
 .bikes b{font-size:21px;letter-spacing:-.01em;line-height:1.25}.bikes span,.bikes small{color:var(--ink2)}.bikes small{grid-column:2;font-size:15px}
@@ -100,25 +103,26 @@ main a,.owner a{text-underline-offset:3px}
 .boardbox p{margin:0 0 10px;max-width:34em}
 .boardbox .own{margin:22px 0 0;font-size:16px}
 section{scroll-margin-top:62px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.pair{max-width:400px}.faces{grid-template-columns:1fr 1fr}.maps,.start{grid-template-columns:1fr}.start{gap:22px}.maps{gap:36px}}
-@media(max-width:760px){.hero{padding:28px 0 12px}section{padding:52px 0}.plans,.boardbox,.all{grid-template-columns:1fr}.boardbox{padding:30px 24px;border-radius:26px}.plan{padding:24px}}
-@media(max-width:520px){.faces{grid-template-columns:1fr}.bikes li{grid-template-columns:1fr}.bikes small{grid-column:1}.cta .btn{width:100%}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.pair{max-width:400px}}
+@media(max-width:760px){.duo{grid-template-columns:1fr}.next{padding:28px 22px;border-radius:26px}.hero{padding:28px 0 12px}section{padding:44px 0}.maps,.faces{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:4px 22px 10px;scroll-padding:22px}.maps figure,.faces figure{flex:0 0 78%;scroll-snap-align:start}.maps figure{flex-basis:70%}.big{margin-top:26px}.sub{margin-bottom:24px}.plans,.boardbox,.all{grid-template-columns:1fr}.boardbox{padding:30px 24px;border-radius:26px}.plan{padding:24px}}
+@media(max-width:520px){.bikes li{grid-template-columns:1fr}.bikes small{grid-column:1}.cta .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+h1{text-wrap:balance}h2{text-wrap:balance}
 </style></head><body>
 
 <nav aria-label="Main"><div>
-<a class="brand" href="#top" aria-label="Pebble, top of page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--stone)"/><circle cx="13" cy="20" r="5" fill="var(--eye)"/><circle cx="27" cy="20" r="5" fill="var(--eye)"/><circle cx="13" cy="21" r="2.4" fill="#16201d"/><circle cx="27" cy="21" r="2.4" fill="#16201d"/><path d="M8 13l9 3M32 13l-9 3M15 30q5-3 10 0" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>Pebble</a>
+<a class="brand" href="#top" aria-label="Dashrock, top of page"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--stone)"/><circle cx="13" cy="20" r="5" fill="var(--eye)"/><circle cx="27" cy="20" r="5" fill="var(--eye)"/><circle cx="13" cy="21" r="2.4" fill="#16201d"/><circle cx="27" cy="21" r="2.4" fill="#16201d"/><path d="M8 13l9 3M32 13l-9 3M15 30q5-3 10 0" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>Dashrock</a>
 <div class="links"><a href="#does">The app</a><a href="board/">The board</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
 <div class="text">
 <span class="tag">Android app · Round Tripper Dash</span>
-<h1>Smooth roads.<br>He'll still complain.</h1>
-<p class="lead">Pebble is the grumpy rock who lives on your bike's round Tripper Dash. All he needs is your Android phone.</p>
-<p class="status"><i></i>Coming to Google Play as Dashrock. Not out yet.</p>
+<h1>A real map on your dash. And a rock with opinions.</h1>
+<p class="lead">Dashrock puts Pebble, a grumpy rock, on your bike's round Tripper Dash. He leads the way, feels the ride and tells you who's calling. All he needs is your Android phone.</p>
+<p class="status"><i></i>Coming to Google Play. Not out yet.</p>
 <div class="cta"><a class="btn" href="#does">See what he does</a><a class="btn ghost" href="board/">On iPhone? Get the board</a></div>
-<p class="owner">Tested on the Himalayan 450. Not tested yet on the Guerrilla 450, Bear 650 and Himalayan 750, which have the same dash. <a href="#bikes">Check your bike</a></p>
+<p class="owner">Tested on the Himalayan 450. The other bikes with this dash are not tested yet. <a href="#bikes">Check your bike</a></p>
 <p class="owner">Have a Pebble board already? <a href="setup/">Set it up</a> or <a href="update/">update it</a>.</p>
 </div>
 <div class="pair" aria-hidden="true">
@@ -139,57 +143,61 @@ section{scroll-margin-top:62px}
 </g></g></svg>
 <div class="bubble" id="bubble">Oh. You again.</div>
 </div>
-<div class="band"><i>TRIP</i> 0.0 km <i>·</i> N</div>
+<div class="live" id="live"><picture><source srcset="img/map-ride-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/map-ride-light.webp" width="526" height="300" alt=""></picture><video id="film" width="526" height="300" muted playsinline preload="none"></video></div>
+<div class="band"></div>
 </div>
-<div class="phone"><span class="name">Dashrock</span><svg viewBox="0 0 200 200"><defs><clipPath id="c"><circle cx="100" cy="100" r="98"/></clipPath></defs><g clip-path="url(#c)"><path d="M0 0h200v114H0z" fill="var(--stone)"/><path d="M0 114h200v86H0z" fill="#0d0f10"/><circle cx="68" cy="66" r="19" fill="var(--eye)"/><circle cx="132" cy="66" r="19" fill="var(--eye)"/><circle cx="68" cy="69" r="8" fill="#16201d"/><circle cx="132" cy="69" r="8" fill="#16201d"/><path d="M47 40l35 11M153 40l-35 11" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/><path d="M88 100q12-10 24 0" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><g fill="#e3e4e1" text-anchor="middle" font-weight="800"><text x="72" y="152" font-size="24">24</text><text x="132" y="152" font-size="24">6</text></g><g fill="#a9aeab" text-anchor="middle" font-size="11"><text x="72" y="168">min moving</text><text x="132" y="168">stops</text></g></g></svg><b>He's on your dash</b><small>Put the phone away. Ride.</small><u>Stop</u></div>
+<div class="phone"><span class="name">Dashrock</span><picture><source srcset="img/app-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/app-light.webp" width="480" height="860" alt=""></picture></div>
 </div>
 </div></header>
 
 <main>
-<section id="does"><div class="wrap">
-<h2>He feels the ride. Then he comments.</h2>
-<p class="sub">What he says about the ride comes from what your bike and phone really tell him. He never makes it up.</p>
+<section class="map" id="does"><div class="wrap" id="map">
+<h2>Follow your dash, not your phone.</h2>
+<p class="sub">Search a place, or share one from your maps app. The next turn stays on your dash, anywhere in India.</p>
+<div class="maps">
+<figure><div class="round"><picture><source srcset="img/map-turn-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/map-turn-light.webp" width="526" height="300" loading="lazy" alt="A map on the round dash with a blue route, a green sign saying left in 130 m, and Pebble looking at the turn from the corner"></picture><span>The bike's own part</span></div><figcaption>Close to a turn, the sign goes green.</figcaption></figure>
+<figure><div class="round"><picture><source srcset="img/map-line-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/map-line-light.webp" width="526" height="300" loading="lazy" alt="The map after a turn, with Pebble in the corner saying: Nice turn. Do not gloat."></picture><span>The bike's own part</span></div><figcaption>He comments on the way. Take another road, and he finds a new one.</figcaption></figure>
+<figure><div class="round"><picture><source srcset="img/map-there-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/map-there-light.webp" width="526" height="300" loading="lazy" alt="Pebble's whole face with a red pin, saying: We're here. Finally."></picture><span>The bike's own part</span></div><figcaption>You made it. He's almost impressed.</figcaption></figure>
+</div>
+<p class="big"><b>No signal? No problem.</b> The roads for your trip are downloaded before you leave, usually less than 3 MB for a short one. After that he works without internet.</p>
+<p class="credit">He doesn't know about traffic jams or closed roads. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Overture Maps Foundation</p>
+</div></section>
+
+<section id="feels"><div class="wrap">
+<h2>Smooth roads. He'll still complain.</h2>
+<p class="sub">Pebble hears what your bike says over its Wi-Fi and feels the road through your phone. He never makes it up.</p>
 <div class="faces">
-<figure class="reveal"><img src="tricks/img/cold.webp" width="526" height="300" loading="lazy" alt="Pebble in mild blue next to a thermometer, saying: Cold oil. Go gentle."><figcaption><h3>Engine heat</h3>Blue and shivery when it's cold, red with a chilli when it's hot.</figcaption></figure>
-<figure class="reveal"><img src="tricks/img/petrol.webp" width="526" height="300" loading="lazy" alt="Pebble annoyed next to a red petrol pump, saying: The pump misses you."><figcaption><h3>Low petrol</h3>He brings a pump with the range your bike reports.</figcaption></figure>
-<figure class="reveal"><img src="tricks/img/traffic.webp" width="526" height="300" loading="lazy" alt="Pebble crying, saying: I could walk."><figcaption><h3>Traffic</h3>He counts every stop. Too many and he cries.</figcaption></figure>
-<figure class="reveal"><img src="tricks/img/call.webp" width="526" height="300" loading="lazy" alt="Pebble annoyed next to an old telephone handset, saying: Mom is calling."><figcaption><h3>Calls</h3>He tells you who it is. Your phone stays in your pocket.</figcaption></figure>
-<figure class="reveal"><img src="tricks/img/song.webp" width="526" height="300" loading="lazy" alt="Pebble annoyed with two rock hands, saying: Turn it down."><figcaption><h3>Songs</h3>He shows the title, then judges it.</figcaption></figure>
-<figure class="reveal"><img src="tricks/img/grade.webp" width="526" height="300" loading="lazy" alt="Pebble smirking with a thumb up, saying: Grade: B. Show-off."><figcaption><h3>Ride report</h3>Minutes, stops, peak heat and a grade you won't like.</figcaption></figure>
+<figure class="reveal"><img src="tricks/img/cold.webp" width="526" height="300" loading="lazy" alt="Pebble in mild blue next to a thermometer, saying: Cold oil. Go gentle."><figcaption><h3>Your engine</h3>He shivers until it's warm, and turns red when it runs hot.</figcaption></figure>
+<figure class="reveal"><img src="tricks/img/petrol.webp" width="526" height="300" loading="lazy" alt="Pebble annoyed next to a red petrol pump, saying: The pump misses you."><figcaption><h3>Your petrol</h3>He shows the range your bike reports, and nags until you fill up.</figcaption></figure>
+<figure class="reveal"><img src="img/hill.webp" width="526" height="300" loading="lazy" alt="Pebble smirking at a snowy mountain with a red flag, saying: 1500 m up. Hello, family."><figcaption><h3>The road</h3>Bends, climbs and hard braking. Mountains are family.</figcaption></figure>
 </div>
 </div></section>
 
-<section class="map" id="map"><div class="wrap">
-<h2>A real map, with a rock in the corner.</h2>
-<p class="sub">Pick a place on your phone, put it away, and follow your dash. The turns are worked out on your phone, so he doesn't get lost when the network does.</p>
-<div class="maps">
-<figure><div class="round"><picture><source srcset="img/map-ride-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/map-ride-light.webp" width="526" height="300" loading="lazy" alt="A map on the round dash with a blue route, the next left turn in 600 m, and Pebble frowning in the corner"></picture><span>The bike's own part</span></div><figcaption>The map stays on while he leads the way.</figcaption></figure>
-<figure><div class="round"><picture><source srcset="img/map-turn-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/map-turn-light.webp" width="526" height="300" loading="lazy" alt="The same map near the turn, with a green sign: left in 200 m"></picture><span>The bike's own part</span></div><figcaption>Close to a turn, the sign goes green.</figcaption></figure>
-<figure><div class="round"><picture><source srcset="img/map-there-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/map-there-light.webp" width="526" height="300" loading="lazy" alt="Pebble's whole face with a red pin, saying: Marina Beach. Finally."></picture><span>The bike's own part</span></div><figcaption>You made it. He's almost impressed.</figcaption></figure>
-</div>
-<p class="credit">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Overture Maps Foundation</p>
+<section id="phone"><div class="wrap duo">
+<div class="round"><img src="tricks/img/call.webp" width="526" height="300" loading="lazy" alt="Pebble annoyed next to an old telephone handset, saying: Mom is calling."><span>The bike's own part</span></div>
+<div><h2>Your phone stays in your pocket.</h2>
+<p class="sub">Who is calling, the song that plays, your calendar and the time all show up on the dash. He never reads your messages.</p>
+<p class="sub">Start him once. After that he joins by himself when your bike is near.</p></div>
 </div></section>
+
+<section id="bikers"><div class="wrap"><div class="next duo">
+<div><span class="tag">Coming later</span>
+<h2>Say hi to the biker ahead.</h2>
+<p>When another Dashrock rider is close, a helmet shows up on your map. Send "Nice bike bro" or "Ride together?" with the joystick, no typing.</p>
+<p>It will be off until you switch it on, with no names and only a rough area. We're still building this, so it won't be in the app from day one.</p></div>
+<div class="round"><picture><source srcset="img/bikers-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/bikers-light.webp" width="526" height="300" loading="lazy" alt="A map with an orange helmet for a biker nearby, a short message from them, and Pebble in the corner"></picture><span>The bike's own part</span></div>
+</div></div></section>
 
 <section id="bikes"><div class="wrap">
 <h2>If the dash is round, he wants in.</h2>
-<p class="sub">Pebble is made for Royal Enfield's 4-inch round Tripper Dash, the one that shows a full map. These bikes have it.</p>
+<p class="sub">Dashrock is made for Royal Enfield's 4-inch round Tripper Dash, the one that shows a full map. These bikes have it.</p>
 <ul class="bikes">
-<li><b>Himalayan 450</b><span class="yes">Tested on the road</span></li>
+<li><b>Himalayan 450</b><span class="yes">Tested on the road</span><small>The newest parts are still being tested.</small></li>
 <li><b>Guerrilla 450</b><span>Same dash, not tested yet</span><small>Not the older Analogue version.</small></li>
 <li><b>Bear 650</b><span>Same dash, not tested yet</span></li>
 <li><b>Himalayan 750</b><span>Same dash, not tested yet</span></li>
 </ul>
 <p class="credit">The small Tripper pod that only shows arrows can't show him.</p>
-</div></section>
-
-<section id="start"><div class="wrap">
-<h2>No board. No wires.</h2>
-<p class="sub">Your phone draws Pebble and sends him over the bike's own Wi-Fi.</p>
-<ol class="start">
-<li><b>Key on</b>Switch on the Wi-Fi in the dash's settings.</li>
-<li><b>Put him on the dash</b>Pick your bike in the app the first time. After that it's one tap.</li>
-<li><b>Phone away</b>The screen can be off. He keeps going.</li>
-</ol>
 </div></section>
 
 <section id="price"><div class="wrap">
@@ -200,7 +208,7 @@ section{scroll-margin-top:62px}
 <div class="plan"><h3>Everything</h3><p class="price"><b>₹199</b> <s aria-hidden="true">₹299</s><span>Early price for the first riders. ₹299 is the price after launch. You pay once, and keep it.</span></p>
 <div class="all">
 <div><h4>From your bike</h4><ul><li>Engine heat, cold and hot</li><li>Petrol range and low fuel</li><li>Traffic and every stop</li><li>Stalls, and he keeps count</li><li>Weak bike battery</li><li>Ride report with a grade</li><li>Joystick: poke him, change his colour</li></ul></div>
-<div><h4>From your phone</h4><ul><li>Who is calling</li><li>The song that plays</li><li>Calendar and reminders</li><li>The time, every hour</li><li>Low phone battery</li><li>A map that leads the way</li></ul></div>
+<div><h4>From your phone</h4><ul><li>The map, for all of India</li><li>The road: bends, hills, hard braking</li><li>Who is calling</li><li>The song that plays</li><li>Calendar and reminders</li><li>The time, every hour</li><li>Low phone battery</li></ul></div>
 </div></div>
 </div>
 <p class="credit">With a Pebble board, everything in the app is free except the map, which needs just the phone.</p>
@@ -215,15 +223,16 @@ section{scroll-margin-top:62px}
 
 <section id="faq"><div class="wrap faq">
 <h2>Things people ask</h2>
-<details><summary>When can I get the app?</summary><p>There's no date yet. It will be called Dashrock on Google Play. He's riding on a test phone now, and then he has to get through Google Play's own tests.</p></details>
+<details><summary>When can I get the app?</summary><p>There's no date yet. Pebble's face, his reactions to the bike, calls and the map have been on real rides. Joining by himself and feeling the road are new and haven't had theirs yet. Then comes Google Play's own test.</p></details>
+<details><summary>How does he get on my dash?</summary><p>Over the bike's own Wi-Fi, with nothing plugged in. Turn the key on, switch on the Wi-Fi in the dash's settings, pick your bike in the app and tap start. Then put the phone away. Its screen can be off.</p></details>
 <details><summary>Which phones does it work on?</summary><p>Android 10 or newer. There is no iPhone app. On iPhone, <a href="board/">the board</a> does the job.</p></details>
 <details><summary>Which bikes?</summary><p>Bikes with the round Tripper Dash: the Himalayan 450, Guerrilla 450, Bear 650 and Himalayan 750. So far he has only ridden on a Himalayan 450. The others have the same dash, so his face should show up, but they may report things like petrol or engine heat differently. The free part lets you see him on your dash before you pay.</p></details>
-<details><summary>App or board?</summary><p>The app needs nothing on the bike, but you start him with a tap. The board costs more and stays on the bike, and he shows up by himself every time you turn the key.</p></details>
+<details><summary>App or board?</summary><p>The app needs nothing on the bike and has the map, but your phone has to be with you. The board costs more, has no map and stays plugged in, so Pebble shows up with any phone, or none.</p></details>
 <details><summary>Does he read my messages?</summary><p>No, never. Calls, songs and your calendar only go to your dash, and only if you allow it. The <a href="privacy/">privacy policy</a> has the details.</p></details>
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>Pebble. Grumpy since 2026.</span><span><a href="privacy/">Privacy</a></span><span>© 2026 karandocs. All rights reserved. <a href="https://github.com/karandocs/pebble-dash/blob/main/LICENSE">Don't copy me.</a></span><span>Not made by or connected to Royal Enfield.</span></div></footer>
+<footer><div class="wrap"><span>Dashrock, with Pebble. Grumpy since 2026.</span><span><a href="privacy/">Privacy</a></span><span>© 2026 karandocs. All rights reserved. <a href="https://github.com/karandocs/pebble-dash/blob/main/LICENSE">Don't copy me.</a></span><span>Not made by or connected to Royal Enfield.</span></div></footer>
 
 <script>
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -235,8 +244,13 @@ const lines=[['Oh. You again.','grumpy'],['Nice road. Too nice.','smug'],['Just 
 ['Who touched my dash?','annoyed'],['Phone in your pocket. Now.','sus'],['Wait. No board?','shock'],['Mind the potholes.','grumpy']];
 function mood(m){$('brows').setAttribute('d',moods[m][0]);$('mouth').setAttribute('d',moods[m][1])}
 function blink(){for(const l of['lidL','lidR']){$(l).setAttribute('height',100);}setTimeout(()=>{for(const l of['lidL','lidR'])$(l).setAttribute('height',0)},120)}
+function live(on){$('live').classList.toggle('off',!on)}
 function look(x,y){$('pupils').style.transform=`translate(${x}px,${y}px)`}
-if(!calm){
+if(calm)live(1);else{
+const film=$('film'),dark=matchMedia('(prefers-color-scheme: dark)'),pick=()=>{film.classList.remove('on');film.src=`img/map-${dark.matches?'dark':'light'}.mp4`;film.load();film.play().catch(()=>{})};
+film.addEventListener('playing',()=>film.classList.add('on'));
+film.addEventListener('ended',()=>{live(0);setTimeout(()=>{film.currentTime=0;film.play().then(()=>live(1),()=>live(1))},9000)});
+dark.addEventListener('change',pick);pick();
 let i=0;setInterval(()=>{i=(i+1)%lines.length;const b=$('bubble');b.style.opacity=0;setTimeout(()=>{b.textContent=lines[i][0];mood(lines[i][1]);b.style.opacity=1;if(lines[i][1]=='shock'){$('screen').style.background='var(--stone2)';setTimeout(()=>$('screen').style.background='',600)}},350)},3600);
 (function loop(){blink();if(Math.random()<.3)setTimeout(blink,260);setTimeout(loop,2200+Math.random()*2600)})();
 setInterval(()=>{if(!follow){const p=[[0,0],[-16,4],[16,4],[0,-12],[-12,-8],[14,-6]][Math.floor(Math.random()*6)];look(...p)}},1700);
