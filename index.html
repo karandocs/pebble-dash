@@ -51,7 +51,7 @@ main a{text-underline-offset:3px}
 .pair{position:relative;max-width:520px;width:100%;margin:0 auto;padding-bottom:9%}
 .pair .round{margin:0 0 0 auto;max-width:none;width:84%}
 .phone{position:absolute;left:0;bottom:0;container-type:inline-size;width:33%;border-radius:22px;background:#c1d0d6;border:5px solid #0d0f10;box-shadow:0 0 0 1px #3a4044,0 24px 60px rgba(0,0,0,.3);overflow:hidden}
-.phone .name{display:block;font-weight:800;font-size:9cqw;line-height:1;padding:7cqw 6cqw 4cqw;color:var(--ink)}
+.phone picture{display:block;padding-top:5cqw}
 .phone img{display:block;width:100%;height:auto}
 @media(prefers-color-scheme:dark){.phone{background:#0d1218}}
 .live{position:absolute;inset:0;background:#0d0f10}
@@ -64,8 +64,8 @@ section{padding:84px 0}.two figcaption{text-wrap:balance}.sub{font-size:20px;mar
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:36px 64px;align-items:center}.duo .sub{margin:0}
 .faces{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.faces figure{margin:0;border-radius:24px;overflow:hidden}.faces img{display:block;width:100%;height:auto}
 #bikers .tag{border-style:dashed;border-color:var(--ink2);background:none}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end}.two figure{margin:0;text-align:center}.two .round{max-width:400px}
-.screenshot{width:270px;margin:0 auto;border:7px solid #0d0f10;border-radius:38px;overflow:hidden;box-shadow:0 0 0 1px #3a4044,0 24px 60px var(--glow)}.screenshot img{display:block;width:100%;height:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end}.two figure{margin:0;text-align:center}.two .round{max-width:400px}.three{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:36px}.three .screenshot{max-width:100%}@media(min-width:761px){.three figcaption{min-height:5.6em}}
+.screenshot{width:270px;margin:0 auto;border:7px solid #0d0f10;border-radius:30px;overflow:hidden;box-shadow:0 0 0 1px #3a4044,0 24px 60px var(--glow)}.screenshot img{display:block;width:100%;height:auto}
 .two figcaption{margin-top:22px;color:var(--ink2);font-size:18px}.two h3,.plan h3{margin:0 0 4px;font-size:24px;color:var(--ink);letter-spacing:-.02em;line-height:1.25}
 .wear{margin-top:20px}.wear .btn{width:100%;min-height:56px;font-size:19px}.wear p{text-wrap:balance;margin:10px 0 0;font-size:15px;color:var(--ink2);text-align:center}
 .picked #hany{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}@media(prefers-reduced-motion:no-preference){.wear:not([hidden]){animation:pop .45s cubic-bezier(.3,1.5,.5,1)}@keyframes pop{0%{transform:scale(.9);opacity:0}}}
@@ -74,9 +74,9 @@ section{padding:84px 0}.two figcaption{text-wrap:balance}.sub{font-size:20px;mar
 .bikes li{display:grid;grid-template-columns:1fr 1fr;gap:2px 20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
 .bikes b{font-size:22px;letter-spacing:-.01em;line-height:1.25}.bikes span{color:var(--ink2)}
 .bikes .yes{color:var(--ink);font-weight:700}.bikes .yes::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:#2f9a5f;margin-right:9px}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px}
-.plan ul{list-style:none;margin:12px 0 0;padding:0;font-size:18px}.plan li{padding:6px 0}.plan em{font-style:normal;font-size:13px;font-weight:700;color:var(--ink2);border:1px dashed var(--ink2);border-radius:99px;padding:2px 9px;margin-left:6px;white-space:nowrap}
+.plan.pro{border:2px solid var(--ink)}.plan .cost{margin:0;font-size:19px;font-weight:700}.offer{margin:26px 0 0;font-size:19px}.fine{margin:4px 0 0;color:var(--ink2);font-size:15px}.plan ul{list-style:none;margin:12px 0 0;padding:0;font-size:18px}.plan li{padding:6px 0}.plan em{font-style:normal;font-size:13px;font-weight:700;color:var(--ink2);border:1px dashed var(--ink2);border-radius:99px;padding:2px 9px;margin-left:6px;white-space:nowrap}
 .boardbox{background:var(--stone);border-radius:32px;padding:52px;display:grid;grid-template-columns:1fr 280px;gap:28px 48px;align-items:center}
 .boardbox p{margin:0;max-width:30em;font-size:18px}.boardbox .btn{width:100%}.act p{font-size:14.5px;margin-top:12px;line-height:1.4}
 .own{margin:28px 0 0;color:var(--ink2)}
@@ -85,7 +85,7 @@ section{padding:84px 0}.two figcaption{text-wrap:balance}.sub{font-size:20px;mar
 .get.out{transform:translateY(120%);visibility:hidden}
 section{scroll-margin-top:62px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:36px}.pair{max-width:400px}}
-@media(max-width:760px){section{padding:54px 0}.hero{padding:28px 0 20px}.duo,.two,.plans,.boardbox{grid-template-columns:1fr}.flip>div:last-child{order:-1}.sub{margin-bottom:28px}.two{gap:52px}.round{max-width:360px}.faces{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:0 22px 6px;scroll-padding:22px}.faces figure{flex:0 0 82%;scroll-snap-align:start}.boardbox{padding:32px 24px;border-radius:26px}.plan{padding:24px}.get .btn{width:100%;max-width:420px}}
+@media(max-width:760px){section{padding:54px 0}.hero{padding:28px 0 20px}.duo,.two,.three,.plans,.boardbox{grid-template-columns:1fr}.flip>div:last-child{order:-1}.sub{margin-bottom:28px}.two{gap:52px}.round{max-width:360px}.faces{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:0 22px 6px;scroll-padding:22px}.faces figure{flex:0 0 82%;scroll-snap-align:start}.boardbox{padding:32px 24px;border-radius:26px}.plan{padding:24px}.get .btn{width:100%;max-width:420px}}
 @media(max-width:520px){.bikes li{grid-template-columns:1fr}.cta .btn{width:100%}.soon{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 .helm .tag{border-style:dashed;border-color:var(--ink2);background:none}.helm .sub{margin-bottom:28px}
@@ -126,14 +126,14 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 </div>
 <div class="pair" aria-hidden="true">
 <div class="round"><div class="live"><picture><source srcset="img/face-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/face-light.webp" width="526" height="300" alt=""></picture><video data-film="img/face-" width="526" height="300" muted playsinline preload="none"></video></div><p class="bike" aria-hidden="true"><b>54</b>km/h</p></div>
-<div class="phone"><span class="name">Dashrock</span><picture><source srcset="img/app-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/app-light.webp" width="480" height="860" alt=""></picture></div>
+<div class="phone"><picture><source srcset="img/app-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/app-light.webp" width="480" height="935" alt=""></picture></div>
 </div>
 </div></header>
 
 <main>
 <section class="map" id="does"><div class="wrap duo" id="map">
 <div><h2>Follow your dash, not your phone.</h2>
-<p class="sub">Turn by turn, anywhere in India.</p></div>
+<p class="sub">Turn by turn across India. Free.</p></div>
 <div class="round"><div class="live"><picture><source srcset="img/map-ride-dark.webp" media="(prefers-color-scheme:dark)"><img loading="lazy" src="img/map-ride-light.webp" width="526" height="300" alt="A map on the round dash with a blue route, the next turn, and the rock watching from the corner"></picture><video data-film="img/map-" data-wait="2500" width="526" height="300" muted playsinline preload="none"></video></div><p class="bike" aria-hidden="true"><b>38</b>km/h</p></div>
 </div></section>
 
@@ -156,9 +156,10 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <section id="bikers"><div class="wrap">
 <h2>Ride solo. Or don't.</h2>
 <p class="sub">See bikers around you. You choose when they see you.</p>
-<div class="two">
+<div class="two three">
 <figure><div class="round"><picture><source srcset="img/bikers-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/bikers-light.webp" width="526" height="300" loading="lazy" alt="A map with two bikers nearby, one in a purple helmet with flames and one in a teal helmet with mountains, the message: Ride together?, and the rock in the corner"></picture><p class="bike" aria-hidden="true"><b>36</b>km/h</p></div><figcaption><h3>Bikers nearby</h3>Say hi right from the dash.</figcaption></figure>
-<figure id="open"><div class="screenshot"><picture><source srcset="img/open-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/open-light.webp" width="720" height="1280" loading="lazy" alt="A phone map around Chennai with six bikers' helmets. One near Tambaram is picked: short ride, about 18 km from you, with a button to send: Ride together?"></picture></div><figcaption><h3>Open to ride</h3>Find riders up to 50&nbsp;km away. Any bike.</figcaption></figure>
+<figure id="open"><div class="screenshot"><picture><source srcset="img/open-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/open-light.webp" width="720" height="1403" loading="lazy" alt="A phone map around Chennai with six bikers' helmets in different colours, your own helmet in the middle, and the words: You're open: tea stop."></picture></div><figcaption><h3>Open to ride</h3>Find riders up to 50&nbsp;km away. Any bike.</figcaption></figure>
+<figure id="places"><div class="screenshot"><picture><source srcset="img/places-dark.webp" media="(prefers-color-scheme:dark)"><img src="img/places-light.webp" width="720" height="1403" loading="lazy" alt="A phone map around Chennai with pins for viewpoints, great roads, tea stops, repairs and two dangers, and a button: Add a place"></picture></div><figcaption><h3>Places</h3>Great roads and tea stops, found by riders.</figcaption></figure>
 </div>
 </div></section>
 
@@ -171,7 +172,7 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <div class="hrow"><button class="btn" id="hany" type="button">Surprise me</button><p id="hname"></p></div>
 <div class="wear" id="wear" hidden><a class="btn" data-get="keep" href="https://docs.google.com/forms/d/e/1FAIpQLSd_J-Nn93pq3hPBLeGiuX1NiILxr9BnxHOkeqbZI2xwCKWLog/viewform" target="_blank" rel="noopener">Wear this helmet</a><p class="pre">Get early access and ride in it first.</p></div><span class="vh" id="hsay" aria-live="polite"></span></div>
 </div>
-<div class="who"><p><span data-h="adv orange none dark"></span><span><b>Rockstar</b>: any helmet, full version.</span></p><p><span data-h=""></span><span><b>Biker</b>: classic grey, free.</span></p></div>
+<div class="who"><p><span data-h="adv orange none dark"></span><span><b>Rockstar</b>: any helmet, with Pro.</span></p><p><span data-h=""></span><span><b>Biker</b>: classic grey, free.</span></p></div>
 <p class="credit">Example bikers.</p>
 </div></section>
 
@@ -182,7 +183,7 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <h2>Made for the round Tripper Dash.</h2>
 <ul class="bikes">
 <li><b>Himalayan 450</b><span class="yes">On the road today</span></li>
-<li><b>Guerrilla 450</b><span>Same round dash, test rides next</span></li>
+<li><b>Guerrilla 450</b><span>Round screen version, test rides next</span></li>
 <li><b>Bear 650</b><span>Same round dash, test rides next</span></li>
 <li><b>Himalayan 750</b><span>Same round dash, test rides next</span></li>
 </ul>
@@ -191,22 +192,26 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 <section id="price"><div class="wrap">
 <h2>Free to start.</h2>
 <div class="plans">
-<div class="plan"><h3>Free</h3><ul><li>The rock's face on your dash</li><li>The bikers map on your phone</li></ul></div>
-<div class="plan"><h3>Full version</h3><ul><li>The map on your dash</li><li>Calls, songs and calendar</li><li>His reactions to your ride</li><li>Bikers on your dash</li><li>Your own helmet</li></ul></div>
+<div class="plan"><h3>Free</h3><p class="cost">₹0</p><ul><li>Directions on your dash</li><li>Open to ride</li><li>Places</li><li>The rock on your dash</li></ul></div>
+<div class="plan"><h3>Trial</h3><p class="cost">₹0 for 7 days</p><ul><li>Everything in Pro</li><li>Starts when you share</li><li>No card needed</li></ul></div>
+<div class="plan pro"><h3>Pro</h3><p class="cost">₹199 per year</p><ul><li>Everything in Free</li><li>Live bike reactions</li><li>Calls, songs and calendar</li><li>Bikers on your dash</li><li>Custom helmets</li></ul></div>
 </div>
+<p class="offer"><b>First 25 riders:</b> ₹199 once, for life.</p>
+<p class="fine">Yearly renews until you cancel.</p>
 </div></section>
 
 <section id="faq"><div class="wrap faq">
 <h2>Questions</h2>
 <details class="pre"><summary>When can I get the app?</summary><p>It's on its way to Google Play. Early riders get it first. <a href="https://docs.google.com/forms/d/e/1FAIpQLSd_J-Nn93pq3hPBLeGiuX1NiILxr9BnxHOkeqbZI2xwCKWLog/viewform" target="_blank" rel="noopener">Join them</a>.</p></details>
 <details><summary>How does it get on my dash?</summary><p>Over the bike's own Wi-Fi. Nothing to plug in.</p><p>Turn the key on, switch on Wi-Fi in the dash's settings, pick your bike in the app and tap start. After that it joins by itself, even with the phone's screen off.</p></details>
-<details><summary>Will it work with my phone and bike?</summary><p><b>Phone:</b> Android 10 or newer. On iPhone, get <a href="board/">the board</a>.</p><p><b>Bike:</b> any with Royal Enfield's 4-inch round Tripper Dash that shows a full map. It rides on the Himalayan 450 today. The Guerrilla 450, Bear 650 and Himalayan 750 get their test rides next, so start free there.</p><p>The Guerrilla 450 Analogue and the small Tripper pod have a different display and don't work with it.</p><p><b>Bikers map on your phone:</b> any bike.</p></details>
+<details><summary>Will it work with my phone and bike?</summary><p><b>Phone:</b> Android 10 or newer. On iPhone, get <a href="board/">the board</a>.</p><p><b>Bike:</b> any with Royal Enfield's 4-inch round Tripper Dash that shows a full map. It rides on the Himalayan 450 today. The Guerrilla 450 with the round screen, Bear 650 and Himalayan 750 get their test rides next, so start free there.</p><p>The Guerrilla 450 Analogue and the small Tripper pod have a different display and don't work with it.</p><p><b>Open to ride and Places on your phone:</b> any bike.</p></details>
 <details><summary>How does the map work?</summary><p>Search a place, or share one from your maps app. The roads are saved on your phone first, usually under 3 MB for a short trip, so it works without signal. Take another road, and it finds a new way.</p><p>It plans by the roads, not by live traffic or closures.</p></details>
+<details><summary>When do I see the map, and when the rock?</summary><p>Pick a place under "Where to?" and the map leads you there. The rest of the time, the dash belongs to the rock.</p><p>With Pro, the map also comes up while Open to ride is on, with the bikers around you. Push the joystick up to switch.</p></details>
 <details><summary>What does the rock react to?</summary><p>Engine heat, petrol, traffic, stalls, bends, hills and hard braking, all from your bike and your phone. After the ride you get a report with a grade.</p></details>
-<details><summary>What comes with the full version?</summary><p>The map on your dash, calls, songs, your calendar, all his reactions, bikers on your dash and your own helmet. The rock's face and the bikers map on your phone are free. You'll see the price on Google Play.</p></details>
-<details><summary>Who can see me on the bikers map?</summary><p>Nobody, until you switch it on. Then riders see your helmet in an area a few kilometres wide, never your exact spot. For riders of 18 and older.</p></details>
+<details><summary>What do I get with Pro?</summary><p>Live reactions to your bike, calls, songs, your calendar, bikers on your dash and custom helmets. Directions, Open to ride and Places are free, and stay free.</p><p>Try it first: share the app once and Pro is yours for 7 days. No card needed.</p></details>
+<details><summary>Who can see me on the bikers map?</summary><p>Nobody, until you say yes in the app. Then riders see your helmet in an area a few kilometres wide, never your exact spot. Invisible mode hides you whenever you like. For riders of 18 and older.</p></details>
 <details><summary>What does it see on my phone?</summary><p>Only what you allow: who is calling, the song and your calendar alerts. Never your messages. More in the <a href="privacy/">privacy policy</a>.</p></details>
-<details><summary>What is the Dashrock board?</summary><p>A small board that puts the rock on the Himalayan 450, for iPhone and Android. It stays plugged in and starts with the key. The map is only in the app.</p><p>With a board, calls, songs and the clock are free in the Android app. <a href="board/">See the board</a>.</p></details>
+<details><summary>What is the Dashrock board?</summary><p>A small board that puts the rock on the Himalayan 450, for iPhone and Android. It stays plugged in and starts with the key. The map is only in the app.</p><p>Pro comes with it in the Android app. <a href="board/">See the board</a>.</p></details>
 </div></section>
 
 <section id="early"><div class="wrap"><div class="boardbox">
