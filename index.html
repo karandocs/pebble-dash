@@ -88,6 +88,7 @@ section{scroll-margin-top:62px}
 @media(max-width:760px){section{padding:54px 0}.hero{padding:28px 0 20px}.duo,.two,.three,.plans,.boardbox{grid-template-columns:1fr}.flip>div:last-child{order:-1}.sub{margin-bottom:28px}.two{gap:52px}.round{max-width:360px}.faces{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:0 22px 6px;scroll-padding:22px}.faces figure{flex:0 0 82%;scroll-snap-align:start}.boardbox{padding:32px 24px;border-radius:26px}.plan{padding:24px}.get .btn{width:100%;max-width:420px}}
 @media(max-width:520px){.bikes li{grid-template-columns:1fr}.cta .btn{width:100%}.soon{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.film{padding-top:36px}.film h2{margin-bottom:24px}.frame{aspect-ratio:16/9;border-radius:26px;overflow:hidden;background:#0d0f10;border:1px solid var(--line);box-shadow:0 24px 60px var(--glow)}.frame iframe{display:block;width:100%;height:100%;border:0}.play{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;width:100%;height:100%;color:#fff;text-decoration:none;font-weight:700;font-size:19px;background:radial-gradient(circle at 50% 40%,#3c4642,#0d0f10 75%)}.play svg{width:84px;height:84px;transition:transform .15s}.play:hover svg{transform:scale(1.06)}.play:focus-visible{outline-offset:-8px;outline-color:#fff;border-radius:26px}.yt{margin:14px 0 0;color:var(--ink2);font-size:16px}
 .helm .tag{border-style:dashed;border-color:var(--ink2);background:none}.helm .sub{margin-bottom:28px}
 .hpick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 44px;align-items:stretch}
 .hmap{position:relative;overflow:hidden;border-radius:28px;border:1px solid var(--line);min-height:440px;background:#dee2da}
@@ -131,6 +132,12 @@ h1{text-wrap:balance}h2{text-wrap:balance}
 </div></header>
 
 <main>
+<section class="film" id="video"><div class="wrap">
+<h2>See it in action.</h2>
+<div class="frame"><a class="play" id="play" href="https://youtu.be/rJ9rCa_hBbY" target="_blank" rel="noopener"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="40" fill="#fff"/><path d="M32 24.5v31L57 40z" fill="#16201d"/></svg><span>Play the video</span></a></div>
+<p class="yt"><a href="https://youtu.be/rJ9rCa_hBbY" target="_blank" rel="noopener">Watch on YouTube</a></p>
+</div></section>
+
 <section class="map" id="does"><div class="wrap duo" id="map">
 <div><h2>Follow your dash, not your phone.</h2>
 <p class="sub">Turn by turn across India. Free.</p></div>
@@ -245,4 +252,6 @@ if(PLAY){document.documentElement.classList.add('play');document.querySelectorAl
 // the button at the bottom: away while the same button, the helmet picker or the end of the page is on the screen
 const seen=new Set(),bar=new IntersectionObserver(es=>{es.forEach(e=>seen[e.isIntersecting?'add':'delete'](e.target));$('get').classList.toggle('out',seen.size>0)});
 [$('herobtn'),document.querySelector('.hpick'),$('early'),document.querySelector('footer')].forEach(e=>bar.observe(e));
-</script><script src="helmets.js" defer></script></body></html>
+</script><script src="helmets.js" defer></script><script>/* nothing comes from YouTube before somebody taps play */
+document.getElementById('play').addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/rJ9rCa_hBbY?autoplay=1&playsinline=1&rel=0';f.title='Dashrock video';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';e.currentTarget.replaceWith(f);f.focus()})</script>
+</body></html>
