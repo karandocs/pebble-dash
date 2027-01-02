@@ -1,0 +1,243 @@
+{
+ "v": 1,
+ "countries": [
+  {
+   "cc": "NP",
+   "release": "2026-12-16.0",
+   "side": "left",
+   "box": [
+    80000000,
+    26250000,
+    88250000,
+    30500000
+   ],
+   "cities": 17,
+   "towns": 193,
+   "pieces": [
+    "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/np-2026-12-16.0.pieces"
+   ],
+   "overview": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/np-2026-12-16.0.overview.gz",
+    "bytes": 1063313,
+    "size": 1584832,
+    "sha256": "5dffd1e024c0850a4d7bd98078611e4b0eafe1774685190a307ab6e5cf98ce5f"
+   },
+   "idx": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/np-2026-12-16.0.idx.gz",
+    "bytes": 2904,
+    "size": 9144,
+    "sha256": "cfbc757a92da71fe01d07e837b0ed6e7493da285faa87663dcbe3afdb9dbb276"
+   },
+   "stops": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/np-2026-12-16.0.stops.gz",
+    "bytes": 661,
+    "size": 696,
+    "sha256": "6d266700ba9b255caf4f34c0571ae152b8c1a2ae922c10c31b64b981432289ba"
+   }
+  },
+  {
+   "cc": "IE",
+   "release": "2026-12-16.0",
+   "side": "left",
+   "box": [
+    -10750000,
+    51250000,
+    -5250000,
+    55500000
+   ],
+   "cities": 13,
+   "towns": 327,
+   "pieces": [
+    "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ie-2026-12-16.0.pieces"
+   ],
+   "overview": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ie-2026-12-16.0.overview.gz",
+    "bytes": 659116,
+    "size": 1141964,
+    "sha256": "19df4f5d87fa61bb1f5ef6ce1b0c3473e2013d8c0f122b19c0e12b3f76dda4a7"
+   },
+   "idx": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ie-2026-12-16.0.idx.gz",
+    "bytes": 2772,
+    "size": 6744,
+    "sha256": "2effc319f92dcb8f859278536f1caf03931ad005fda70aa7c75dda519d8dfa1e"
+   },
+   "stops": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ie-2026-12-16.0.stops.gz",
+    "bytes": 12727,
+    "size": 15456,
+    "sha256": "70d74a95f1c68eb96dfe5f1131320ba4a266bb2248d841f569113a54c6b15c5f"
+   }
+  },
+  {
+   "cc": "MA",
+   "release": "2026-12-16.0",
+   "side": "right",
+   "box": [
+    -17250000,
+    20500000,
+    -750000,
+    36000000
+   ],
+   "cities": 37,
+   "towns": 236,
+   "pieces": [
+    "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ma-2026-12-16.0.pieces"
+   ],
+   "overview": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ma-2026-12-16.0.overview.gz",
+    "bytes": 1913699,
+    "size": 3901604,
+    "sha256": "2722af8bc5d2181a04c6e5cbfbcc63ed23d489b021d54904d23e8c0fe18787b5"
+   },
+   "idx": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ma-2026-12-16.0.idx.gz",
+    "bytes": 10019,
+    "size": 52248,
+    "sha256": "520dec92df945d1d1b98438517f2788c81006e8f572f45653a9e6ca1b86dcc73"
+   },
+   "stops": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ma-2026-12-16.0.stops.gz",
+    "bytes": 9751,
+    "size": 11608,
+    "sha256": "415b6de863ce29fb33699051189b0f0eb7ee1b011877f4d396a0fddddfb3c512"
+   }
+  },
+  {
+   "cc": "IT",
+   "release": "2026-12-16.0",
+   "side": "right",
+   "box": [
+    6500000,
+    35250000,
+    18750000,
+    47250000
+   ],
+   "cities": 101,
+   "towns": 1345,
+   "pieces": [
+    "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/it-2026-12-16.0.pieces"
+   ],
+   "overview": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/it-2026-12-16.0.overview.gz",
+    "bytes": 3865913,
+    "size": 8201332,
+    "sha256": "97d29d5f2055c7f2170869f9e5fa6934ee0c622997f3e5f5d898e540a2ddea23"
+   },
+   "idx": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/it-2026-12-16.0.idx.gz",
+    "bytes": 8081,
+    "size": 30024,
+    "sha256": "5f58f9803c55576fd2f15171df05a06fc3ebd41d1cf6bbf7c26f5f137e02be85"
+   },
+   "stops": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/it-2026-12-16.0.stops.gz",
+    "bytes": 131149,
+    "size": 169240,
+    "sha256": "8911cfadfccd3d6a8c029fa556e0ef0c585191f49b284dd7055209bf83283cc5"
+   }
+  },
+  {
+   "cc": "FR",
+   "release": "2026-12-16.0",
+   "side": "right",
+   "box": [
+    -5250000,
+    41250000,
+    9750000,
+    51250000
+   ],
+   "cities": 73,
+   "towns": 1332,
+   "pieces": [
+    "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/fr-2026-12-16.0.pieces"
+   ],
+   "overview": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/fr-2026-12-16.0.overview.gz",
+    "bytes": 5934152,
+    "size": 12547216,
+    "sha256": "90ef44427e64086440de1c93068224d4b4f718ec3198238a764f78e9c35a204a"
+   },
+   "idx": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/fr-2026-12-16.0.idx.gz",
+    "bytes": 12783,
+    "size": 31272,
+    "sha256": "c45c6a40a7f41a9b87942bb64b380f36ff2d58f9a5ee8dbbc8e33b6c0de82a8f"
+   },
+   "stops": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/fr-2026-12-16.0.stops.gz",
+    "bytes": 69765,
+    "size": 85936,
+    "sha256": "8eaaf0078dac81a0a93ec64f93bd04372260bba741d6af2603ed84a3efc15aad"
+   }
+  },
+  {
+   "cc": "AR",
+   "release": "2026-12-16.0",
+   "side": "right",
+   "box": [
+    -73750000,
+    -55250000,
+    -53500000,
+    -21750000
+   ],
+   "cities": 107,
+   "towns": 689,
+   "pieces": [
+    "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ar-2026-12-16.0.pieces"
+   ],
+   "overview": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ar-2026-12-16.0.overview.gz",
+    "bytes": 3619042,
+    "size": 7040736,
+    "sha256": "86b8e5fda338ccac62150da2227f8833e62407cddcbc15d7c9bb092a08d8f79c"
+   },
+   "idx": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ar-2026-12-16.0.idx.gz",
+    "bytes": 45934,
+    "size": 137112,
+    "sha256": "c795036f3a7079ea216a23c862bb48bf35ac7e50fbcebe0936ace6b06087d86a"
+   },
+   "stops": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/ar-2026-12-16.0.stops.gz",
+    "bytes": 28450,
+    "size": 33136,
+    "sha256": "60464712783bbf384c9e651f354db6b5d085e7947fd34752f85dc7ab0e66e08b"
+   }
+  },
+  {
+   "cc": "US",
+   "release": "2026-12-16.0",
+   "side": "right",
+   "box": [
+    -179250000,
+    18750000,
+    -66750000,
+    71500000
+   ],
+   "cities": 1171,
+   "towns": 8019,
+   "pieces": [
+    "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/us-2026-12-16.0.pieces"
+   ],
+   "overview": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/us-2026-12-16.0.overview.gz",
+    "bytes": 26269831,
+    "size": 53739896,
+    "sha256": "bba0adae7e6b87dcc02afde59fb15d386f99c6df98ab2b46223d12bb1f3db439"
+   },
+   "idx": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/us-2026-12-16.0.idx.gz",
+    "bytes": 191677,
+    "size": 1171032,
+    "sha256": "8e25092e3baa4d6c002f461a84a0e31c1085fc695c650ff12a09b9b24c75bbb0"
+   },
+   "stops": {
+    "url": "https://github.com/karandocs/pebble-dash/releases/download/maps-2026-12-16/us-2026-12-16.0.stops.gz",
+    "bytes": 591141,
+    "size": 759920,
+    "sha256": "74942bae582d1d973bfb01da5f09dd2aaf3c930573eaea17f12dd2697224db2a"
+   }
+  }
+ ]
+}
